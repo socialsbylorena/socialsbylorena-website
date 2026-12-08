@@ -20,7 +20,7 @@
     "sub": "We run your channels from the first idea to the finished post. Step by step, you gain visibility with your audience and build a real community that eventually reaches out to you.",
     "cta": "Book a first call",
     "cta2": "Send a message",
-    "trust": "Your two-person team from Dresden. Remote across the German-speaking region.",
+    "trust": "Your two-person team from Dresden.",
     "images": [
       "/images/hero-1.jpg",
       "/images/hero-2.jpg",
@@ -233,7 +233,7 @@
     "immobilien": {
       "label": "Agents, developers and property managers",
       "title": "Real Estate",
-      "text": "Become the trusted contact in your region, long before a sale is on the table.",
+      "text": "Become the trusted contact in your region, before anyone starts buying or selling.",
       "cta": "Go to Real Estate"
     }
   },
@@ -254,7 +254,7 @@
       "sub": "There are enough beautiful stock photos and videos on the internet. We focus on showing the personality of your company and building a real connection with your followers.",
       "cta": "Book a first call",
       "cta2": "Send a message",
-      "trust": "Your two-person team from Dresden. Remote across the German-speaking region.",
+      "trust": "Your two-person team from Dresden.",
       "images": [
         "/images/hero-reise-1.jpg",
         "/images/hero-reise-2.jpg",
@@ -309,11 +309,11 @@
     },
     "hero": {
       "eyebrow": "Social media for agents, developers and property managers",
-      "title": "Win the trust of owners in your region and beyond",
-      "sub": "Real estate is built on trust. We position you on Instagram and LinkedIn as a competent contact, so owners think of you first when a sale is coming up.",
+      "title": "Win the trust of buyers and owners in your region",
+      "sub": "Real estate is built on trust. We position you on Instagram and LinkedIn as a competent contact, so your target group already thinks of you before they get in touch with an agent.",
       "cta": "Book a first call",
       "cta2": "Send a message",
-      "trust": "Your two-person team from Dresden. Remote across the German-speaking region.",
+      "trust": "Your two-person team from Dresden.",
       "images": [
         "/images/hero-immobilien-1.jpg",
         "/images/hero-immobilien-2.jpg",
@@ -323,15 +323,15 @@
     "problem": {
       "eyebrow": "Sound familiar?",
       "title": "You do good work, but online all agents look the same?",
-      "text": "On property portals, similar floor plans and prices sit right next to each other. How carefully you work with your clients and how you solve problems is invisible there. In the end the job often goes to whoever stands out visibly from the crowd.",
+      "text": "On property portals, similar floor plans and prices sit right next to each other. How carefully you work with your clients and how you solve problems is invisible there. In the end the job often goes to whoever clearly stands out from the crowd.",
       "points": [
         {
           "title": "Too late in the conversation",
-          "text": "Portals usually reach people only after the decision has long been made. Owners who will sell in a few months, due to an inheritance or a move, do not know you yet."
+          "text": "Portals usually reach people only after the decision has long been made. Owners who will sell in a few months, and buyers who are just starting to search, do not know you yet."
         },
         {
-          "title": "Pure property photos do not stick",
-          "text": "A post about a single property is quickly forgotten, and nobody wants to see only ads on social media. What counts is the team behind the name, a clear stance and genuine content that builds trust."
+          "title": "Effort without results",
+          "text": "Someone on your team already looks after your online presence, or you pay an agency for it. A lot of time and effort goes in, and still no qualified enquiries come out."
         },
         {
           "title": "No time for implementation",
@@ -341,23 +341,23 @@
     },
     "loesung": {
       "eyebrow": "Our solution",
-      "title": "How you become the first choice locally",
-      "intro": "You share your expertise briefly on camera and we take care of the entire execution. This way you build a reputation online that backs you up straight away in the first call.",
+      "title": "From follower to enquiry: your way in 3 steps",
+      "intro": "You share your expertise and insider tips with us, and we take care of the entire execution. This way you build a reputation online that backs you up straight away in the first call.",
       "items": [
         {
           "title": "Become known early",
-          "text": "With authentic insights into your day-to-day, clear selling tips and your business successes, you reach owners in your region before they start looking for another agent."
+          "text": "With authentic insights into your day-to-day, clear tips on buying and selling and your business successes, you reach owners and buyers in your region before they start looking for an agent."
         },
         {
-          "title": "Personality instead of pure ads",
-          "text": "We put you in front of the camera and show how you work and what your company stands for. From the material you give us, we create professional and authentic posts."
+          "title": "Personality instead of self-promotion",
+          "text": "We put you in front of the camera and show how you work and what your company stands for. From your material we create content that sounds like you and offers real value."
         },
         {
-          "title": "Clean and pre-qualified",
-          "text": "We want your community to grow and you to stand clearly apart from other real estate companies. That is why we value transparency, honesty and uniqueness in your content. At the same time we look after your followers and pre-qualify serious enquiries for you."
+          "title": "A clear process to the enquiry",
+          "text": "We build social media for you as a working sales funnel and put great value on transparency and uniqueness in your content. At the same time we look after your community and pre-qualify serious enquiries for you."
         }
       ],
-      "note": "Honestly: social media replaces neither a good valuation nor your negotiating skills. But it makes sure people trust you before the first call.",
+      "note": "",
       "cta": "Book a first call"
     }
   }

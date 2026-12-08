@@ -20,7 +20,7 @@
     "sub": "Wir betreuen Ihre Kanäle von der ersten Idee bis zum fertigen Beitrag. So gewinnen Sie Schritt für Schritt Sichtbarkeit in Ihrer Zielgruppe und bauen eine echte Community auf, die am Ende auch bei Ihnen anfragt.",
     "cta": "Erstgespräch buchen",
     "cta2": "Nachricht schreiben",
-    "trust": "Ihr Zweierteam aus Dresden. Remote im gesamten deutschsprachigen Raum.",
+    "trust": "Ihr Zweierteam aus Dresden.",
     "images": [
       "/images/hero-1.jpg",
       "/images/hero-2.jpg",
@@ -233,7 +233,7 @@
     "immobilien": {
       "label": "Makler, Bauträger und Verwalter",
       "title": "Immobilienbranche",
-      "text": "Werden Sie in Ihrer Region als vertrauenswürdiger Ansprechpartner bekannt, noch bevor ein Verkauf ansteht.",
+      "text": "Werden Sie in Ihrer Region als vertrauenswürdiger Ansprechpartner bekannt, noch bevor jemand kauft oder verkauft.",
       "cta": "Zur Immobilienbranche"
     }
   },
@@ -254,7 +254,7 @@
       "sub": "Schöne Stockfotos und Videos gibt es im Internet genug. Wir legen Wert darauf, die Persönlichkeit Ihres Unternehmens zu zeigen und eine echte Verbindung zu Ihren Followern aufzubauen.",
       "cta": "Erstgespräch buchen",
       "cta2": "Nachricht schreiben",
-      "trust": "Ihr Zweierteam aus Dresden. Remote im gesamten deutschsprachigen Raum.",
+      "trust": "Ihr Zweierteam aus Dresden.",
       "images": [
         "/images/hero-reise-1.jpg",
         "/images/hero-reise-2.jpg",
@@ -309,11 +309,11 @@
     },
     "hero": {
       "eyebrow": "Social Media für Makler, Bauträger und Verwalter",
-      "title": "Gewinnen Sie das Vertrauen von Eigentümern in Ihrer Region und darüber hinaus",
-      "sub": "Immobilien sind Vertrauenssache. Wir positionieren Sie auf Instagram und LinkedIn als kompetenten Ansprechpartner, damit Eigentümer zuerst an Sie denken, wenn ein Verkauf ansteht.",
+      "title": "Gewinnen Sie das Vertrauen von Käufern und Eigentümern in Ihrer Region",
+      "sub": "Immobilien sind Vertrauenssache. Wir positionieren Sie auf Instagram und LinkedIn als kompetenten Ansprechpartner, damit Ihre Zielgruppe schon an Sie denkt, bevor sie Kontakt zu einem Makler aufnimmt.",
       "cta": "Erstgespräch buchen",
       "cta2": "Nachricht schreiben",
-      "trust": "Ihr Zweierteam aus Dresden. Remote im gesamten deutschsprachigen Raum.",
+      "trust": "Ihr Zweierteam aus Dresden.",
       "images": [
         "/images/hero-immobilien-1.jpg",
         "/images/hero-immobilien-2.jpg",
@@ -323,15 +323,15 @@
     "problem": {
       "eyebrow": "Erkennen Sie sich wieder?",
       "title": "Sie leisten gute Arbeit, aber online wirken alle Makler gleich?",
-      "text": "Auf Immobilienportalen stehen ähnliche Grundrisse und Preise direkt nebeneinander. Wie sorgfältig Sie mit Ihren Kunden arbeiten und wie Sie Probleme lösen, sieht dort niemand. Am Ende bekommt oft derjenige den Auftrag, der sich sichtbar von der Masse abhebt.",
+      "text": "Auf Immobilienportalen stehen ähnliche Grundrisse und Preise direkt nebeneinander. Wie sorgfältig Sie mit Ihren Kunden arbeiten und wie Sie Probleme lösen, sieht dort niemand. Am Ende bekommt oft derjenige den Auftrag, der sich deutlich von der Masse abhebt.",
       "points": [
         {
           "title": "Zu spät im Gespräch",
-          "text": "Portale erreichen Menschen meistens erst, wenn die Entscheidung längst gefallen ist. Eigentümer, bei denen ein Verkauf durch Erbschaft oder Umzug erst in einigen Monaten ansteht, kennen Sie bis dahin noch gar nicht."
+          "text": "Portale erreichen Menschen meist erst, wenn die Entscheidung längst gefallen ist. Eigentümer, die in einigen Monaten verkaufen, und Käufer, die gerade erst anfangen zu suchen, kennen Sie bis dahin noch gar nicht."
         },
         {
-          "title": "Reine Objektbilder bleiben nicht hängen",
-          "text": "Ein Beitrag über ein einzelnes Objekt ist schnell vergessen, und niemand möchte auf Social Media nur Werbung sehen. Was zählt, sind das Team hinter dem Namen, eine klare Haltung und echte Inhalte, die Vertrauen wecken."
+          "title": "Aufwand ohne Ergebnis",
+          "text": "Jemand aus Ihrem Team kümmert sich schon um Ihren Online-Auftritt, oder Sie bezahlen eine Agentur dafür. Es steckt viel Zeit und Mühe drin, und trotzdem kommen keine qualifizierten Anfragen."
         },
         {
           "title": "Keine Zeit für die Umsetzung",
@@ -341,23 +341,23 @@
     },
     "loesung": {
       "eyebrow": "Unsere Lösung",
-      "title": "So werden Sie zur ersten Wahl vor Ort",
-      "intro": "Sie teilen Ihr Fachwissen kurz vor der Kamera und wir kümmern uns um die gesamte Umsetzung. So bauen Sie sich online einen Ruf auf, der Ihnen im Erstgespräch sofort den Rücken stärkt.",
+      "title": "Vom Follower zur Anfrage: Ihr Weg in 3 Schritten",
+      "intro": "Sie teilen uns Ihr Fachwissen und Ihre Insider-Tipps, und wir kümmern uns um die gesamte Umsetzung. So bauen Sie online einen Ruf auf, der Ihnen im Erstgespräch sofort den Rücken stärkt.",
       "items": [
         {
           "title": "Frühzeitig bekannt werden",
-          "text": "Mit authentischen Einblicken in Ihren Alltag, klaren Tipps zum Verkauf sowie Ihren Unternehmenserfolgen erreichen Sie Eigentümer in Ihrer Region, noch bevor diese nach einem anderen Makler suchen."
+          "text": "Mit authentischen Einblicken in Ihren Alltag, klaren Tipps zum Kauf und Verkauf sowie Ihren Unternehmenserfolgen erreichen Sie Eigentümer und Käufer in Ihrer Region, noch bevor diese nach einem Makler suchen."
         },
         {
-          "title": "Persönlichkeit statt reiner Anzeigen",
-          "text": "Wir stellen Sie vor die Kamera und zeigen Ihre Arbeitsweise sowie Ihre Unternehmensphilosophie. Aus dem Material, das Sie uns liefern, erstellen wir professionelle und authentische Beiträge."
+          "title": "Persönlichkeit statt Eigenwerbung",
+          "text": "Wir stellen Sie vor die Kamera und zeigen Ihre Arbeitsweise sowie Ihre Unternehmensphilosophie. Aus Ihrem Material machen wir Inhalte, die nach Ihnen klingen und echten Mehrwert bieten."
         },
         {
-          "title": "Sauber und vorqualifiziert",
-          "text": "Wir möchten, dass Ihre Community wächst und Sie sich klar von anderen Immobilienunternehmen abheben. Deshalb legen wir viel Wert auf Transparenz, Ehrlichkeit und Einzigartigkeit in Ihren Inhalten. Gleichzeitig betreuen wir Ihre Follower und qualifizieren ernsthafte Anfragen für Sie vor."
+          "title": "Klarer Prozess bis zur Anfrage",
+          "text": "Wir bauen Ihnen Social Media als funktionierenden Sales Funnel auf und legen viel Wert auf Transparenz und Einzigartigkeit in Ihren Inhalten. Gleichzeitig betreuen wir Ihre Community und qualifizieren ernsthafte Anfragen für Sie vor."
         }
       ],
-      "note": "Ehrlich gesagt: Social Media ersetzt weder eine gute Bewertung noch Ihr Verhandlungsgeschick. Es sorgt aber dafür, dass Menschen Ihnen schon vor dem ersten Anruf vertrauen.",
+      "note": "",
       "cta": "Erstgespräch buchen"
     }
   }
