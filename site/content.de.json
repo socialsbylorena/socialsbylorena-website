@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Socials by Lorena | Social Media Management für Reiseveranstalter, Hotels & Travel Brands",
-    "description": "Content- und Kundenakquise-System auf Social Media für Reiseveranstalter, Hotels und Travel Brands. Strategie, Content, Community Management und Reporting aus einer Hand."
+    "title": "Socials by Lorena | Social Media Management für Reise- und Immobilienunternehmen",
+    "description": "Content- und Kundenakquise-System auf Social Media für Reiseveranstalter, Hotels, Makler, Bauträger und Verwalter. Strategie, Content, Community Management und Reporting aus einer Hand."
   },
   "nav": {
     "about": "Über uns",
@@ -10,20 +10,22 @@
     "stimmen": "Stimmen",
     "kontakt": "Kontakt",
     "cta": "Erstgespräch buchen",
-    "menu": "Menü"
+    "menu": "Menü",
+    "reise": "Reisebranche",
+    "immobilien": "Immobilienbranche"
   },
   "hero": {
-    "eyebrow": "Social Media für Reiseveranstalter, Hotels & Travel Brands",
-    "title": "Damit Ihre Kunden Sie bereits lieben, bevor sie bei Ihnen buchen.",
-    "sub": "Wir verwandeln Ihre Social Media Kanäle in eine digitale Erlebniswelt. Mit authentischem Content und echtem Community Building stärken wir Ihre Marke und sorgen ganz natürlich für mehr Buchungen.",
+    "eyebrow": "Social Media für Reise- und Immobilienunternehmen",
+    "title": "Damit Ihre Kunden Sie bereits kennen, bevor sie zum Hörer greifen.",
+    "sub": "Wir machen aus Ihrem Betriebsalltag nahbaren Content und bauen eine echte Community auf. Strategie, Schnitt, Texte und Community Management übernehmen wir. Sie liefern das Rohmaterial, wir sagen Ihnen genau, was.",
     "cta": "Jetzt Erstgespräch buchen!",
     "cta2": "E-Mail schreiben",
-    "trust": "Ihr Dreamteam aus Dresden. Remote im gesamten DACH-Raum."
-  },
-  "problem": {
-    "eyebrow": "Erkennen Sie sich wieder?",
-    "title": "Sie verkaufen fantastische Reisen, sind aber zu abhängig von Mundpropaganda?",
-    "text": "Social Media kostet Sie Zeit und Nerven, ohne dass Ihre Marke wirklich strahlt? Währenddessen begeistert die Konkurrenz online Ihre Zielgruppe und sichert sich die Buchungen. Lassen Sie uns das ändern!"
+    "trust": "Ihr Dreamteam aus Dresden. Remote im gesamten DACH-Raum.",
+    "images": [
+      "/images/hero-1.jpg",
+      "/images/hero-2.jpg",
+      "/images/hero-3.jpg"
+    ]
   },
   "about": {
     "eyebrow": "Über uns",
@@ -50,7 +52,7 @@
     "tabs": [
       {
         "label": "Strategie & Research",
-        "text": "Wir definieren Ihre Positionierung und Zielgruppe. Durch Viral Market Research analysieren wir, was in der Reisebranche begeistert. Ein eigener Voice-Style-Guide garantiert 100 % Authentizität."
+        "text": "Wir definieren Ihre Positionierung und Zielgruppe. Durch Viral Market Research analysieren wir, was in Ihrer Branche begeistert. Ein eigener Voice-Style-Guide garantiert 100 % Authentizität."
       },
       {
         "label": "Content & Design",
@@ -58,7 +60,7 @@
       },
       {
         "label": "Veröffentlichung & Community",
-        "text": "Wir planen alle Posts vor (Strategic Upload). Plus aktives Community Management: Wir antworten Followern, bauen echte Beziehungen auf und filtern ernsthafte Buchungsanfragen für Sie vor."
+        "text": "Wir planen alle Posts vor (Strategic Upload). Plus aktives Community Management: Wir antworten Followern, bauen echte Beziehungen auf und filtern ernsthafte Anfragen für Sie vor."
       },
       {
         "label": "Analyse & Sparring",
@@ -109,7 +111,7 @@
       },
       {
         "title": "Viral Market Research",
-        "text": "Wir analysieren, welcher Content in Ihrem Markt aktuell inspiriert."
+        "text": "Wir machen eine Trendrecherche, welcher Content in Ihrer Branche aktuell funktioniert."
       },
       {
         "title": "Skripte & Guided Filming",
@@ -117,7 +119,7 @@
       },
       {
         "title": "High-End Editing",
-        "text": "Wir schneiden und designen. Sie geben per 1-Klick im Content-Kalender frei."
+        "text": "Wir schneiden und designen Ihren Content. Sie geben ihn per Klick im Content-Kalender frei."
       },
       {
         "title": "Strategic Upload",
@@ -125,7 +127,7 @@
       },
       {
         "title": "Community & Analyse",
-        "text": "Wir pflegen den Austausch mit Ihren Kunden und optimieren stetig die Strategie."
+        "text": "Wir interagieren mit Ihren Followern und analysieren monatlich die Beiträge. Anhand dessen optimieren wir stetig die Strategie."
       }
     ]
   },
@@ -187,13 +189,13 @@
       "thanksText": "Wir melden uns innerhalb von 24 Stunden persönlich bei Ihnen.",
       "error": "Das hat leider nicht geklappt. Bitte schreiben Sie uns direkt an lb@socialsbylorena.com."
     },
-    "footnote": "Zweier-Team aus Dresden. Wir betreuen Unternehmen in der Tourismusbranche. Sie kommen aus einer anderen Branche? Sprechen Sie uns trotzdem gerne an!",
+    "footnote": "Zweier-Team aus Dresden. Wir betreuen Unternehmen aus der Reise- und Immobilienbranche. Sie kommen aus einer anderen Branche? Sprechen Sie uns trotzdem gerne an!",
     "calendarConsent": "Für die Terminbuchung binden wir den Kalender von Google ein. Beim Laden werden Daten, z. B. Ihre IP-Adresse, an Google übertragen. Mit einem Klick stimmen Sie dem zu.",
     "calendarLoad": "Kalender laden",
     "calendarOpen": "Oder direkt bei Google öffnen"
   },
   "footer": {
-    "tagline": "Full-Service Social-Media-Management für Hotellerie, Reiseunternehmen und Travel Brands.",
+    "tagline": "Full-Service-Social-Media-Management für Reise-, Hotel- und Immobilienunternehmen.",
     "imprint": "Impressum",
     "privacy": "Datenschutz",
     "legalNote": "",
@@ -215,5 +217,146 @@
     "accept": "Kalender erlauben",
     "decline": "Ablehnen",
     "settings": "Cookie-Einstellungen"
+  },
+  "branchen": {
+    "eyebrow": "Ihre Branche",
+    "title": "Wo wir Sie unterstützen.",
+    "intro": "Wählen Sie Ihre Branche und sehen Sie, wie wir genau Ihre Herausforderungen angehen.",
+    "reise": {
+      "label": "Reiseveranstalter, Hotels & Travel Brands",
+      "title": "Reisebranche",
+      "text": "Damit Ihre Kunden Sie lieben, bevor sie bei Ihnen buchen.",
+      "cta": "Zur Reisebranche"
+    },
+    "immobilien": {
+      "label": "Makler, Bauträger & Verwalter",
+      "title": "Immobilienbranche",
+      "text": "Damit Eigentümer Sie kennen, bevor sie jemand anderen anrufen.",
+      "cta": "Zur Immobilienbranche"
+    }
+  },
+  "legal": {
+    "imprint": "Impressum",
+    "privacy": "Datenschutzerklärung",
+    "back": "Zurück zur Startseite",
+    "note": ""
+  },
+  "reise": {
+    "meta": {
+      "title": "Social Media für Reiseveranstalter, Hotels & Travel Brands | Socials by Lorena",
+      "description": "Content- und Kundenakquise-System auf Social Media für Reiseveranstalter, Hotels und Travel Brands. Strategie, Content und Community Management aus einer Hand."
+    },
+    "hero": {
+      "eyebrow": "Social Media für Reiseveranstalter, Hotels & Travel Brands",
+      "title": "Damit Ihre Kunden Sie bereits lieben, bevor sie bei Ihnen buchen.",
+      "sub": "Wir verwandeln Ihre Social Media Kanäle in eine digitale Erlebniswelt. Mit authentischem Content und echtem Community Building stärken wir Ihre Marke und sorgen ganz natürlich für mehr Buchungen.",
+      "cta": "Jetzt Erstgespräch buchen!",
+      "cta2": "E-Mail schreiben",
+      "trust": "Ihr Dreamteam aus Dresden. Remote im gesamten DACH-Raum.",
+      "images": [
+        "/images/hero-reise-1.jpg",
+        "/images/hero-reise-2.jpg",
+        "/images/hero-reise-3.jpg"
+      ]
+    },
+    "problem": {
+      "eyebrow": "Erkennen Sie sich wieder?",
+      "title": "Sie verkaufen fantastische Reisen, sind aber zu abhängig von Mundpropaganda?",
+      "text": "Social Media kostet Sie Zeit und Nerven, ohne dass Ihre Marke wirklich strahlt? Währenddessen begeistert die Konkurrenz online Ihre Zielgruppe und sichert sich die Buchungen. Lassen Sie uns das ändern!",
+      "points": [
+        {
+          "title": "Instagram läuft nebenher",
+          "text": "Zwischen Beratung, Reiseplanung und Saisonspitzen bleibt für Social Media keine Zeit. Gepostet wird, wenn es passt, ohne Strategie und ohne Rhythmus."
+        },
+        {
+          "title": "Schöne Bilder, wenig Nähe",
+          "text": "Traumstrände gibt es überall. Was fehlt, sind Gesichter, Geschichten und das Gefühl, wie es bei Ihnen wirklich ist."
+        },
+        {
+          "title": "Material liegt brach",
+          "text": "Reiseleiter und Kunden liefern tolles Material. Es liegt auf Festplatten, weil niemand Zeit hat, es zu sichten und zu schneiden."
+        }
+      ]
+    },
+    "loesung": {
+      "eyebrow": "Unsere Lösung",
+      "title": "So machen wir Ihre Reisen sichtbar.",
+      "intro": "Sie liefern das Rohmaterial, wir übernehmen Strategie, Content, Posting und Community. Ihr Profil wird zur täglichen Inspiration für Ihren idealen Kunden.",
+      "items": [
+        {
+          "title": "Strategie statt Bauchgefühl",
+          "text": "Wir definieren Positionierung, Zielgruppe und Content-Säulen. Per Viral Market Research sehen wir, was in der Reisebranche begeistert. Ein eigener Voice-Style-Guide sorgt dafür, dass alles nach Ihnen klingt."
+        },
+        {
+          "title": "Nähe durch echte Gesichter",
+          "text": "Mit Skripten und unserer Guided Filming Session drehen Sie Ihren Monats-Content in 2–3 Stunden selbst. Ihr Team und Ihre Reiseleiter werden zu vertrauten Gesichtern, wir schneiden und designen alles."
+        },
+        {
+          "title": "Anfragen statt nur Likes",
+          "text": "Wir posten zur besten Zeit, antworten Ihren Followern und filtern ernsthafte Buchungsanfragen für Sie vor. In monatlichen Strategy-Sessions optimieren wir den Erfolg."
+        }
+      ],
+      "note": "",
+      "cta": "Jetzt Erstgespräch buchen!"
+    }
+  },
+  "immobilien": {
+    "meta": {
+      "title": "Social Media für Makler, Bauträger & Verwalter | Socials by Lorena",
+      "description": "Social Media Management für Immobilienunternehmen: Strategie, Content und Community Management aus einer Hand, damit Eigentümer Sie kennen, bevor sie anrufen."
+    },
+    "hero": {
+      "eyebrow": "Social Media für Makler, Bauträger & Verwalter",
+      "title": "Damit Eigentümer Sie schon kennen, bevor sie jemand anderen anrufen.",
+      "sub": "Wir machen Sie auf Instagram und LinkedIn zum bekannten Gesicht Ihrer Region. Strategie, Schnitt, Texte und Community Management übernehmen wir. Sie liefern das Rohmaterial, wir sagen Ihnen genau, was.",
+      "cta": "Jetzt Erstgespräch buchen!",
+      "cta2": "E-Mail schreiben",
+      "trust": "Ihr Dreamteam aus Dresden. Remote im gesamten DACH-Raum.",
+      "images": [
+        "/images/hero-immobilien-1.jpg",
+        "/images/hero-immobilien-2.jpg",
+        "/images/hero-immobilien-3.jpg"
+      ]
+    },
+    "problem": {
+      "eyebrow": "Erkennen Sie sich wieder?",
+      "title": "Sie arbeiten sorgfältig, aber online wirkt alles wie bei allen anderen?",
+      "text": "Auf Portalen stehen ähnliche Grundrisse, Texte und Preise nebeneinander. Wie Sie denken, vermarkten und Probleme lösen, sieht dort niemand. Währenddessen wird der Sichtbarere zuerst angerufen. Lassen Sie uns das ändern!",
+      "points": [
+        {
+          "title": "Zu spät im Blick",
+          "text": "Portale erreichen Menschen erst, wenn sie schon suchen. Eigentümer, bei denen Erbschaft, Umzug oder Trennung erst anstehen, kennen Sie noch nicht."
+        },
+        {
+          "title": "Objektposts bauen keine Marke",
+          "text": "Ein Beitrag pro Objekt ist nach dem Verkauf verschwunden. Es bleibt kein Gesicht und keine Haltung, an die man sich erinnert."
+        },
+        {
+          "title": "Keine Zeit, kein Risiko",
+          "text": "Beratung, Besichtigungen und Verhandlungen füllen den Tag. Dazu kommt die Sorge vor Fehlern bei Bildrechten und Pflichtangaben."
+        }
+      ]
+    },
+    "loesung": {
+      "eyebrow": "Unsere Lösung",
+      "title": "So machen wir Sie sichtbar.",
+      "intro": "Sie liefern das Rohmaterial, wir übernehmen Strategie, Content, Posting und Community. Ihr Profil zeigt, wie Sie denken und arbeiten, bevor jemand zum Hörer greift.",
+      "items": [
+        {
+          "title": "Früh bekannt werden",
+          "text": "Mit Marktübersichten, Verkaufsabläufen und Checklisten erreichen Sie Eigentümer, bevor ein Verkauf akut wird. Wir planen die Reichweite auf Instagram und LinkedIn lokal für Ihre Region."
+        },
+        {
+          "title": "Haltung statt Objekt-Kacheln",
+          "text": "Reels mit Gesicht, Einordnungen und Einblicke in Ihren Alltag. Mit Skripten und unserer Guided Filming Session drehen Sie Ihren Monats-Content in 2–3 Stunden selbst, wir schneiden und designen alles."
+        },
+        {
+          "title": "Sauber und vorqualifiziert",
+          "text": "Wir antworten Ihren Followern und filtern ernsthafte Anfragen für Sie vor. Bei Bildern und Personen achten wir auf Einwilligungen und Pflichtangaben. Die rechtliche Prüfung bleibt bei Ihnen."
+        }
+      ],
+      "note": "Ehrlich gesagt: Social Media ersetzt weder Bewertung noch Verhandlung. Es wärmt vor, senkt Skepsis und macht das Erstgespräch leichter.",
+      "cta": "Jetzt Erstgespräch buchen!"
+    }
   }
 }

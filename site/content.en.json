@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Socials by Lorena | Social Media Management for Tour Operators, Hotels & Travel Brands",
-    "description": "A content and client-acquisition system on social media for tour operators, hotels and travel brands. Strategy, content, community management and reporting from one source."
+    "title": "Socials by Lorena | Social Media Management for Travel and Real Estate Companies",
+    "description": "A content and client-acquisition system on social media for tour operators, hotels, agents, developers and property managers. Strategy, content, community management and reporting from one source."
   },
   "nav": {
     "about": "About Us",
@@ -10,20 +10,22 @@
     "stimmen": "Testimonials",
     "kontakt": "Contact",
     "cta": "Book a Discovery Call",
-    "menu": "Menu"
+    "menu": "Menu",
+    "reise": "Travel",
+    "immobilien": "Real Estate"
   },
   "hero": {
-    "eyebrow": "Social Media for Tour Operators, Hotels & Travel Brands",
-    "title": "Make sure your customers love you before they book.",
-    "sub": "We turn your channels into a digital experience. Through authentic content and active community building, we strengthen your brand and naturally drive more bookings.",
+    "eyebrow": "Social Media for Travel and Real Estate Companies",
+    "title": "Make sure your customers know you before they pick up the phone.",
+    "sub": "We turn your everyday business into relatable content and build a genuine community. We handle strategy, editing, copy and community management. You provide the raw footage, we tell you exactly what to film.",
     "cta": "Book Discovery Call",
     "cta2": "Send us an Email",
-    "trust": "Dream team from Dresden, Germany. Working remotely across Europe."
-  },
-  "problem": {
-    "eyebrow": "Sound familiar?",
-    "title": "Offering fantastic travel experiences, but too dependent on word-of-mouth?",
-    "text": "Does social media cost you time and nerves without your brand truly shining? Meanwhile, competitors are inspiring your target audience online and securing bookings. Let's change that!"
+    "trust": "Dream team from Dresden, Germany. Working remotely across Europe.",
+    "images": [
+      "/images/hero-1.jpg",
+      "/images/hero-2.jpg",
+      "/images/hero-3.jpg"
+    ]
   },
   "about": {
     "eyebrow": "About us",
@@ -50,7 +52,7 @@
     "tabs": [
       {
         "label": "Strategy & Research",
-        "text": "We define your positioning and target audience. Through Viral Market Research, we analyze what captivates the travel industry. A dedicated voice-style guide ensures 100% authenticity."
+        "text": "We define your positioning and target audience. Through Viral Market Research, we analyze what captivates your industry. A dedicated voice-style guide ensures 100% authenticity."
       },
       {
         "label": "Content & Design",
@@ -58,7 +60,7 @@
       },
       {
         "label": "Publishing & Community",
-        "text": "We schedule all posts in advance (Strategic Upload). Plus active Community Management: We reply to followers, build genuine relationships, and pre-qualify serious booking inquiries."
+        "text": "We schedule all posts in advance (Strategic Upload). Plus active Community Management: We reply to followers, build genuine relationships, and pre-qualify serious inquiries."
       },
       {
         "label": "Analysis & Sparring",
@@ -109,7 +111,7 @@
       },
       {
         "title": "Viral Market Research",
-        "text": "We analyze what kind of content currently inspires your market."
+        "text": "We research which content is currently working in your industry."
       },
       {
         "title": "Scripts & Guided Filming",
@@ -117,7 +119,7 @@
       },
       {
         "title": "High-End Editing",
-        "text": "We edit and design. You approve via a 1-click dashboard."
+        "text": "We edit and design your content. You approve it with one click in the content calendar."
       },
       {
         "title": "Strategic Upload",
@@ -125,7 +127,7 @@
       },
       {
         "title": "Community & Analysis",
-        "text": "We engage with your customers and continuously optimize the strategy."
+        "text": "We interact with your followers and analyze your posts monthly. Based on that, we continuously optimize the strategy."
       }
     ]
   },
@@ -187,16 +189,16 @@
       "thanksText": "We will get back to you personally within 24 hours.",
       "error": "That didn't work, sorry. Please write to us directly at lb@socialsbylorena.com."
     },
-    "footnote": "Two-person team from Dresden. We work with companies in the tourism industry. Coming from a different industry? Feel free to get in touch anyway!",
+    "footnote": "Two-person team from Dresden. We work with companies in the travel and real estate industries. Coming from a different industry? Feel free to get in touch anyway!",
     "calendarConsent": "To book appointments we embed Google's calendar. When it loads, data such as your IP address is sent to Google. By clicking, you agree to this.",
     "calendarLoad": "Load calendar",
     "calendarOpen": "Or open directly on Google"
   },
   "footer": {
-    "tagline": "Full-service social media management for hotels, tour operators, and travel brands.",
+    "tagline": "Full-service social media management for travel, hospitality and real estate companies.",
     "imprint": "Legal notice",
     "privacy": "Privacy policy",
-    "legalNote": "The legal notice and privacy policy are provided in German.",
+    "legalNote": "",
     "rights": "All rights reserved.",
     "top": "Scroll to top",
     "navTitle": "Pages",
@@ -215,5 +217,146 @@
     "accept": "Allow calendar",
     "decline": "Decline",
     "settings": "Cookie settings"
+  },
+  "branchen": {
+    "eyebrow": "Your industry",
+    "title": "Where we support you.",
+    "intro": "Pick your industry and see how we tackle your specific challenges.",
+    "reise": {
+      "label": "Tour operators, hotels & travel brands",
+      "title": "Travel",
+      "text": "Make sure your customers love you before they book.",
+      "cta": "Go to Travel"
+    },
+    "immobilien": {
+      "label": "Agents, developers & property managers",
+      "title": "Real Estate",
+      "text": "Make sure owners know you before they call someone else.",
+      "cta": "Go to Real Estate"
+    }
+  },
+  "legal": {
+    "imprint": "Legal notice",
+    "privacy": "Privacy policy",
+    "back": "Back to home page",
+    "note": "The legal notice and the privacy policy are provided in German."
+  },
+  "reise": {
+    "meta": {
+      "title": "Social Media for Tour Operators, Hotels & Travel Brands | Socials by Lorena",
+      "description": "A content and client-acquisition system on social media for tour operators, hotels and travel brands. Strategy, content and community management from one source."
+    },
+    "hero": {
+      "eyebrow": "Social Media for Tour Operators, Hotels & Travel Brands",
+      "title": "Make sure your customers love you before they book.",
+      "sub": "We turn your channels into a digital experience. Through authentic content and active community building, we strengthen your brand and naturally drive more bookings.",
+      "cta": "Book Discovery Call",
+      "cta2": "Send us an Email",
+      "trust": "Dream team from Dresden, Germany. Working remotely across Europe.",
+      "images": [
+        "/images/hero-reise-1.jpg",
+        "/images/hero-reise-2.jpg",
+        "/images/hero-reise-3.jpg"
+      ]
+    },
+    "problem": {
+      "eyebrow": "Sound familiar?",
+      "title": "Offering fantastic travel experiences, but too dependent on word-of-mouth?",
+      "text": "Does social media cost you time and nerves without your brand truly shining? Meanwhile, competitors are inspiring your target audience online and securing bookings. Let's change that!",
+      "points": [
+        {
+          "title": "Instagram runs on the side",
+          "text": "Between consultations, trip planning and peak season there is no time for social media. Posts go out when it fits, without a strategy and without a rhythm."
+        },
+        {
+          "title": "Beautiful pictures, little closeness",
+          "text": "Dream beaches are everywhere. What's missing are faces, stories and a sense of what it's really like with you."
+        },
+        {
+          "title": "Material goes unused",
+          "text": "Tour guides and customers deliver great footage. It sits on hard drives because nobody has time to sort and edit it."
+        }
+      ]
+    },
+    "loesung": {
+      "eyebrow": "Our solution",
+      "title": "How we make your trips visible.",
+      "intro": "You provide the raw footage, we handle strategy, content, posting and community. Your profile becomes a daily inspiration for your ideal customer.",
+      "items": [
+        {
+          "title": "Strategy instead of gut feeling",
+          "text": "We define your positioning, target audience and content pillars. Through Viral Market Research we see what captivates the travel industry. A dedicated voice-style guide makes sure everything sounds like you."
+        },
+        {
+          "title": "Closeness through real faces",
+          "text": "With scripts and our Guided Filming Session you shoot your monthly content in 2–3 hours. Your team and your tour guides become familiar faces, and we edit and design everything."
+        },
+        {
+          "title": "Inquiries instead of just likes",
+          "text": "We post at the best times, reply to your followers and pre-qualify serious booking inquiries for you. In monthly strategy sessions we keep improving the results."
+        }
+      ],
+      "note": "",
+      "cta": "Book Discovery Call"
+    }
+  },
+  "immobilien": {
+    "meta": {
+      "title": "Social Media for Agents, Developers & Property Managers | Socials by Lorena",
+      "description": "Social media management for real estate companies: strategy, content and community management from one source, so owners know you before they call."
+    },
+    "hero": {
+      "eyebrow": "Social Media for Agents, Developers & Property Managers",
+      "title": "Make sure owners know you before they call someone else.",
+      "sub": "We make you the well-known face of your region on Instagram and LinkedIn. We handle strategy, editing, copy and community management. You provide the raw footage, we tell you exactly what to film.",
+      "cta": "Book Discovery Call",
+      "cta2": "Send us an Email",
+      "trust": "Dream team from Dresden, Germany. Working remotely across Europe.",
+      "images": [
+        "/images/hero-immobilien-1.jpg",
+        "/images/hero-immobilien-2.jpg",
+        "/images/hero-immobilien-3.jpg"
+      ]
+    },
+    "problem": {
+      "eyebrow": "Sound familiar?",
+      "title": "You work with care, but online everything looks like everyone else?",
+      "text": "On property portals, similar floor plans, texts and prices sit side by side. How you think, market and solve problems is invisible there. Meanwhile, the more visible competitor gets the first call. Let's change that!",
+      "points": [
+        {
+          "title": "Seen too late",
+          "text": "Portals only reach people once they are already searching. Owners who are about to inherit, move or separate don't know you yet."
+        },
+        {
+          "title": "Listing posts don't build a brand",
+          "text": "A post per property is gone after the sale. No face and no attitude remain for people to remember."
+        },
+        {
+          "title": "No time, no risk",
+          "text": "Consultations, viewings and negotiations fill your day. On top comes the worry about mistakes with image rights and mandatory information."
+        }
+      ]
+    },
+    "loesung": {
+      "eyebrow": "Our solution",
+      "title": "How we make you visible.",
+      "intro": "You provide the raw footage, we handle strategy, content, posting and community. Your profile shows how you think and work before anyone picks up the phone.",
+      "items": [
+        {
+          "title": "Become known early",
+          "text": "With market overviews, sales processes and checklists you reach owners before a sale becomes urgent. We plan local reach on Instagram and LinkedIn for your region."
+        },
+        {
+          "title": "Attitude instead of listing tiles",
+          "text": "Reels with a face, market insights and a look into your day. With scripts and our Guided Filming Session you shoot your monthly content in 2–3 hours, and we edit and design everything."
+        },
+        {
+          "title": "Clean and pre-qualified",
+          "text": "We reply to your followers and pre-qualify serious inquiries for you. For images and people we watch consents and mandatory information. The legal review stays with you."
+        }
+      ],
+      "note": "Honestly: social media replaces neither a valuation nor a negotiation. It warms people up, lowers scepticism and makes the first conversation easier.",
+      "cta": "Book Discovery Call"
+    }
   }
 }

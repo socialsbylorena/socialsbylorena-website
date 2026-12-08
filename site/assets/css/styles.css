@@ -445,6 +445,52 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
 .tab{font-size:.72rem;letter-spacing:.08em;padding:16px clamp(8px,1vw,18px);white-space:nowrap}
 @media (min-width:901px){.tablist{flex-wrap:nowrap;gap:0}}
 /* Über uns: größeres Foto */
-.about-grid{grid-template-columns:1.2fr 1fr}
-.about-photo{max-width:640px}
-@media (max-width:900px){.about-grid{grid-template-columns:1fr}.about-photo{max-width:480px}}
+.about-grid{grid-template-columns:1.1fr 1fr}
+.about-photo{max-width:520px;aspect-ratio:52/55}
+@media (max-width:900px){.about-grid{grid-template-columns:1fr}.about-photo{max-width:440px;aspect-ratio:4/5}}
+
+/* ───────── Branchen-Auswahl (Startseite) ───────── */
+.bgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--gap-grid);max-width:1000px;margin:var(--gap-block) auto 0}
+.bcard{display:flex;flex-direction:column;gap:12px;background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:clamp(28px,3.6vw,48px);transition:transform .5s var(--ease),box-shadow .5s var(--ease),border-color .4s}
+.bcard:hover{transform:translateY(-6px);border-color:var(--taupe);box-shadow:0 30px 50px -36px rgba(49,3,31,.4)}
+.bcard-label{font-size:var(--fs-eyebrow);font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--taupe)}
+.bcard p{color:var(--ink-soft)}
+.bcard-cta{display:inline-flex;align-items:center;gap:.6em;margin-top:10px;font-weight:600;font-size:.95rem;color:var(--bordeaux)}
+.bcard:hover .btn-ico{transform:translateX(4px)}
+@media (max-width:760px){.bgrid{grid-template-columns:1fr}}
+
+/* ───────── Lösung (Unterseiten) ───────── */
+.solve{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap-grid);margin-top:var(--gap-block)}
+.solve li{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:clamp(26px,3vw,40px);display:flex;flex-direction:column;gap:12px}
+.solve-no{font-family:var(--f-head);font-size:clamp(2.4rem,3.6vw,3.2rem);line-height:1;color:var(--sand)}
+.solve p{color:var(--ink-soft)}
+.solve-note{max-width:62ch;margin:var(--gap-block) auto 0;text-align:center;color:var(--ink-soft);font-style:italic}
+.solve-cta{display:flex;justify-content:center;margin-top:var(--gap-block)}
+.solve-note+.solve-cta{margin-top:32px}
+@media (max-width:1000px){.solve{grid-template-columns:1fr}}
+
+/* ───────── Navigation: mehr Einträge ───────── */
+.nav-links{white-space:nowrap}
+.nav-links a[aria-current=page]::after{transform:scaleX(1)}
+@media (max-width:1180px){.nav-cta{display:none}}
+@media (max-width:1060px) and (min-width:901px){.nav-links{gap:16px;font-size:.84rem}}
+
+/* ───────── Rechtstexte als eigene Seiten ───────── */
+.legal{padding-top:clamp(130px,14vw,180px)}
+.legal .wrap--narrow{display:block}
+.legal-back{margin-bottom:28px;font-size:var(--fs-small);color:var(--ink-soft)}
+.legal .h2{margin-bottom:12px}
+.legal-note{color:var(--ink-soft);font-size:var(--fs-small);margin-bottom:8px}
+.legal-body{margin-top:28px;color:var(--ink-soft);font-size:.98rem;line-height:1.75}
+.legal-body>div{margin-bottom:28px}
+.legal-body h4{margin:0 0 6px;font-size:1.05rem;color:var(--ink)}
+.legal-body p+p{margin-top:10px}
+.legal-body a{color:var(--bordeaux);text-decoration:underline;text-underline-offset:3px}
+.page-plain .nav{background:rgba(255,255,255,.92);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
+.page-plain .nav:not(.scrolled) .logo{color:var(--bordeaux)}
+.page-plain .nav:not(.scrolled) .logo span{color:var(--taupe)}
+.page-plain .nav:not(.scrolled) .nav-links a{color:var(--ink)}
+.page-plain .nav:not(.scrolled) .lang,.page-plain .nav:not(.scrolled) .lang a{color:var(--ink-soft)}
+.page-plain .nav:not(.scrolled) .lang a[aria-current]{color:var(--bordeaux)}
+.page-plain .nav:not(.scrolled) .nav-cta{background:var(--bordeaux);color:#fff}
+.page-plain .nav:not(.scrolled) .burger span{background:var(--bordeaux)}
