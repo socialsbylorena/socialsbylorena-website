@@ -15,12 +15,12 @@
     "immobilien": "Immobilienbranche"
   },
   "hero": {
-    "eyebrow": "Social Media für Reise- und Immobilienunternehmen",
-    "title": "Damit Ihre Kunden Sie bereits kennen, bevor sie zum Hörer greifen.",
-    "sub": "Wir machen aus Ihrem Betriebsalltag nahbaren Content und bauen eine echte Community auf. Strategie, Schnitt, Texte und Community Management übernehmen wir. Sie liefern das Rohmaterial, wir sagen Ihnen genau, was.",
-    "cta": "Jetzt Erstgespräch buchen!",
-    "cta2": "E-Mail schreiben",
-    "trust": "Ihr Dreamteam aus Dresden. Remote im gesamten DACH-Raum.",
+    "eyebrow": "Social Media für Reise und Immobilien",
+    "title": "Wir machen Ihr Unternehmen sichtbar.",
+    "sub": "Wir betreuen Ihre Kanäle von der ersten Idee bis zum fertigen Beitrag. So gewinnen Sie Schritt für Schritt Sichtbarkeit in Ihrer Zielgruppe und bauen eine echte Community auf, die am Ende auch bei Ihnen anfragt.",
+    "cta": "Erstgespräch buchen",
+    "cta2": "Nachricht schreiben",
+    "trust": "Ihr Zweierteam aus Dresden. Remote im gesamten deutschsprachigen Raum.",
     "images": [
       "/images/hero-1.jpg",
       "/images/hero-2.jpg",
@@ -34,117 +34,119 @@
       {
         "name": "Lorena",
         "role": "Strategie, Content & Design",
-        "text": "Lorena (Grafikdesign & Social Media) leitet Ihre Kanäle und sorgt für Premium-Content."
+        "text": "Lorena ist Grafikdesignerin und Social Media Managerin und übernimmt Strategie, Design und Schnitt aller Inhalte."
       },
       {
         "name": "Christian",
         "role": "Vertrieb & Prozesse",
-        "text": "Christian (Vertriebs-Ass) hält im Hintergrund die Prozesse am Laufen."
+        "text": "Christian kümmert sich im Hintergrund um Prozesse und Abläufe sowie um den Vertrieb und die Analyse."
       }
     ],
-    "intro": "Seit 2022 bereisen wir als digitale Nomaden die Welt und buchen unsere Aufenthalte genau wie Ihre Kunden: inspiriert durch Social Media. Diesen authentischen Kunden-Blick bringen wir in unsere Zusammenarbeit ein.",
-    "outro": "Ihr Dreamteam für direkte Kommunikation und einen starken digitalen Auftritt, ohne anonyme Agentur-Strukturen."
+    "intro": "Seit 2022 reisen wir als digitale Nomaden um die Welt und lassen uns bei möglichen Unterkünften und Reisen genau wie Ihre Kunden über Social Media inspirieren. Diesen ehrlichen Blick von außen bringen wir in unsere tägliche Arbeit mit ein.",
+    "outro": "Bei uns landen Sie nicht in einer anonymen Großagentur mit ständig wechselnden Ansprechpartnern. Sie arbeiten direkt mit uns als Zweierteam. Wir sind flexibel, denken mit und erklären Ihnen immer offen, warum wir welchen Schritt gehen."
   },
   "leistungen": {
     "eyebrow": "Unsere Leistungen",
-    "title": "Alles, was Sie brauchen.",
-    "intro": "Wir bieten ein komplettes Done-For-You Social Media Management. Sie liefern das Rohmaterial, wir übernehmen Strategie, Content, Posting und Community. Ihr Profil wird zur täglichen Inspiration für Ihren idealen Kunden.",
+    "title": "Alles aus einer Hand",
+    "intro": "Unser Fokus liegt auf organischem Social Media, das langfristig Vertrauen aufbaut. Sie liefern das Rohmaterial aus Ihrem Alltag und wir kümmern uns um den gesamten Rest.",
     "tabs": [
       {
-        "label": "Strategie & Research",
-        "text": "Wir definieren Ihre Positionierung und Zielgruppe. Durch Viral Market Research analysieren wir, was in Ihrer Branche begeistert. Ein eigener Voice-Style-Guide garantiert 100 % Authentizität."
+        "label": "Strategie und Recherche",
+        "text": "Wir legen gemeinsam fest, wofür Ihre Marke steht und wen Sie erreichen möchten. Durch eine genaue Marktrecherche finden wir heraus, welche Themen in Ihrer Branche wirklich funktionieren. Dabei achten wir streng darauf, dass jeder Beitrag echt bleibt und nach Ihnen klingt."
       },
       {
-        "label": "Content & Design",
-        "text": "High-End Editing für Reels und Stories. Wir schreiben Skripte, die Emotionen wecken statt nach Werbung zu klingen. Mit unserer Guided Filming Session (inkl. Setup & Shot-Liste) drehen Sie Ihren Monats-Content in nur 2–3 Stunden selbst ab."
+        "label": "Content und Design",
+        "text": "Wir wollen weg von austauschbarer Werbung und hin zu echter Persönlichkeit. Dafür schreiben wir klare Skripte und drehen nach einfachen Anweisungen. Wenn Sie nicht aus dem Raum Dresden kommen, nehmen Sie Ihren gesamten Monatsbedarf mit unserer Anleitung in nur zwei bis drei Stunden selbst auf. Danach übernehmen wir das Video Editing und Design für Ihre Social Media Beiträge."
       },
       {
-        "label": "Veröffentlichung & Community",
-        "text": "Wir planen alle Posts vor (Strategic Upload). Plus aktives Community Management: Wir antworten Followern, bauen echte Beziehungen auf und filtern ernsthafte Anfragen für Sie vor."
+        "label": "Veröffentlichung und Community",
+        "text": "Wir planen alle Beiträge sauber vor und sorgen für einen festen Rhythmus auf Ihren Kanälen. Gleichzeitig bleiben wir aktiv für Ihre Follower da, beantworten Kommentare und Nachrichten und filtern ernsthafte Kundenanfragen für Sie vor."
       },
       {
-        "label": "Analyse & Sparring",
-        "text": "Ihr Content Command Center: Ein zentrales Dashboard für Kalender, Freigaben und Reportings. In monatlichen Strategy-Sessions optimieren wir den Erfolg. Für Feedback zwischendurch gibt es unseren direkten WhatsApp-Support."
+        "label": "Analyse und Austausch",
+        "text": "Sie erhalten Zugang zu Ihrem eigenen Content Kalender, in dem Sie alle Beiträge ganz einfach per Klick freigeben können. Am Ende jedes Monats werten wir gemeinsam aus, was am besten ankam, und passen die Strategie für den nächsten Monat an. Für schnelle Fragen zwischendurch sind wir jederzeit per WhatsApp für Sie erreichbar."
       }
     ],
     "extrasTitle": "Zusätzlich buchbar",
     "extras": [
       {
-        "label": "Branding & Grafikdesign",
-        "text": "Ihre Marke verfügt noch über kein einheitliches Branding? Kein Problem. Wir erstellen Ihnen ein klares Marken-Kit mit Logo, Farben, Schriften und Feed-Vorlagen, egal ob für Ihre Website oder Printmedien. Alles aus einem Guss und perfekt passend zu Ihrem Unternehmen."
+        "label": "Branding und Grafikdesign",
+        "text": "Ihre Marke hat noch kein einheitliches Erscheinungsbild? Wir entwickeln ein klares Paket mit Logo, Farben, Schriften und Vorlagen für Ihre Kanäle. Alles passt zusammen, sowohl online als auch für Ihre Drucksachen."
       },
       {
         "label": "Landingpages",
-        "text": "Ihre Website ist veraltet oder braucht ein Glow-Up? Gerne! Wir designen und programmieren Ihre neue Landingpage – mit klarem Aufbau, passenden Texten, modernem Design und integrierter Kontakt- oder Buchungsmöglichkeit."
+        "text": "Ihre Website ist in die Jahre gekommen und braucht einen frischen Anstrich? Wir gestalten und programmieren Ihre neue Seite mit klarem Aufbau, verständlichen Texten und direkter Kontaktmöglichkeit."
       },
       {
-        "label": "Content-Shootings vor Ort",
-        "text": "Sie trauen sich nicht zu, den Content selbst zu drehen? Im Raum Sachsen kommen wir für einen Content-Tag gerne direkt zu Ihnen ins Unternehmen. Ihr Standort liegt außerhalb unseres Umkreises? Dann schicken wir Videografen und Fotografen aus unserem Netzwerk zu Ihnen. So entsteht an nur einem Tag das Material für die nächsten drei Monate."
+        "label": "Content Shooting vor Ort",
+        "text": "Sie möchten die Videos lieber nicht selbst drehen? In Sachsen kommen wir gerne direkt zu Ihnen ins Unternehmen. Liegt Ihr Standort weiter weg, schicken wir erfahrene Fotografen und Videografen aus unserem Netzwerk zu Ihnen. An nur einem Tag entsteht so Material für die nächsten drei Monate."
       },
       {
-        "label": "LinkedIn-Management",
-        "text": "LinkedIn ist für Sie noch eine Grauzone, aber Sie möchten das Potenzial gerne nutzen? Wir bauen Ihr LinkedIn-Profil auf, entwickeln eine fundierte Strategie und Profiloptimierung und verfassen Ihre Beiträge. Ideal für B2B-Kontakte und Geschäftspartner."
+        "label": "LinkedIn Betreuung",
+        "text": "LinkedIn ist für Sie noch Neuland? Wir überarbeiten Ihr Profil, entwickeln eine klare Strategie und schreiben Ihre Beiträge. Das ist ideal, um neue Geschäftskontakte und Partner zu gewinnen."
       },
       {
-        "label": "Paid Ads",
-        "text": "Sie haben Meta Ads bereits probiert, aber bisher mehr Geld verbrannt als eingenommen? Wir boosten Ihre stärksten Beiträge mit zielgerichteter bezahlter Werbung. Mit einer smarten Paid-Ads-Strategie generieren wir qualitative Leads für Ihr Unternehmen."
+        "label": "Bezahlte Werbung",
+        "text": "Sie haben schon Anzeigen geschaltet, aber bisher kaum Ergebnisse gesehen? Sobald Ihre Kanäle organisch gut laufen, bewerben wir Ihre stärksten Beiträge gezielt weiter und holen so noch mehr passende Anfragen rein."
       },
       {
-        "label": "Social-Media-Beratung",
-        "text": "Sie benötigen nur das Fundament oder möchten einen Ihrer Mitarbeiter schulen? Wir bauen gemeinsam Ihre Social-Media-Strategie auf. Unabhängig von unseren Standard-Paketen bieten wir eine dreimonatige Intensivberatung an. Darin entwickeln wir die Strategie und befähigen Sie, selbst zum Social-Media-Experten zu werden. Wir geben Ihnen das komplette Handwerkszeug mit."
+        "label": "Social Media Beratung",
+        "text": "Sie möchten Ihre Kanäle lieber selbst betreuen oder einen Mitarbeiter schulen? In unserer dreimonatigen Begleitung bauen wir gemeinsam das Fundament auf und geben Ihnen das gesamte Handwerkszeug für den Alltag mit."
       }
     ],
     "extrasHint": "Klick für mehr"
   },
   "ablauf": {
     "eyebrow": "Der Ablauf",
-    "title": "So läuft die Zusammenarbeit ab.",
+    "title": "So arbeiten wir zusammen",
     "intro": "",
     "steps": [
       {
         "title": "Kennenlernen",
-        "text": "Unverbindlicher Call & maßgeschneidertes Angebot."
+        "text": "Wir sprechen unverbindlich über Ihre Ziele und erstellen ein passendes Angebot."
       },
       {
-        "title": "Deep-Dive Onboarding",
-        "text": "Fragebogen & Kickoff-Call für Ihre 90-Tage-Content-Strategie."
+        "title": "Startgespräch",
+        "text": "Mit einem kurzen Fragebogen und einem gemeinsamen Gespräch legen wir Ihre Strategie für die ersten 90 Tage fest."
       },
       {
-        "title": "Viral Market Research",
-        "text": "Wir machen eine Trendrecherche, welcher Content in Ihrer Branche aktuell funktioniert."
+        "title": "Marktrecherche",
+        "text": "Wir prüfen genau, welche Inhalte in Ihrer Branche aktuell für Reichweite und Anfragen sorgen."
       },
       {
-        "title": "Skripte & Guided Filming",
-        "text": "Wir liefern Skripte und Drehanweisungen, Sie liefern Content."
+        "title": "Skripte und Dreh",
+        "text": "Sie erhalten einfache Drehanweisungen und Skripte von uns und senden uns die fertigen Aufnahmen zu."
       },
       {
-        "title": "High-End Editing",
-        "text": "Wir schneiden und designen Ihren Content. Sie geben ihn per Klick im Content-Kalender frei."
+        "title": "Schnitt und Design",
+        "text": "Wir schneiden Ihre Videos, gestalten die Grafiken und legen alles zur Freigabe in Ihren Kalender."
       },
       {
-        "title": "Strategic Upload",
-        "text": "Wir posten Ihren Content zur besten Zeit."
+        "title": "Veröffentlichung",
+        "text": "Nach Ihrer Freigabe laden wir alle Beiträge zu den besten Zeiten für Sie hoch."
       },
       {
-        "title": "Community & Analyse",
-        "text": "Wir interagieren mit Ihren Followern und analysieren monatlich die Beiträge. Anhand dessen optimieren wir stetig die Strategie."
+        "title": "Community und Auswertung",
+        "text": "Wir kümmern uns um Ihre Follower, werten jeden Monat gemeinsam die Performance Ihrer Beiträge aus und entwickeln so Ihre Kanäle stetig weiter."
       }
     ]
   },
   "fit": {
     "eyebrow": "Passt das?",
-    "title": "Sind wir ein Match?",
-    "yesTitle": "Guter Fit, wenn …",
-    "noTitle": "Kein Fit, wenn …",
+    "title": "Passt eine Zusammenarbeit?",
+    "yesTitle": "Wir passen gut zusammen, wenn Sie …",
+    "noTitle": "Wir passen eher nicht zusammen, wenn Sie …",
     "yes": [
-      "Sie bereit sind, sich vor der Kamera zu zeigen.",
-      "Sie monatlich ca. 2-3 Stunden für den Dreh investieren.",
-      "Sie Ihre Marke langfristig aufbauen wollen (Marathon, kein Sprint)."
+      "bereit sind, sich oder Ihr Team vor der Kamera zu zeigen.",
+      "jeden Monat etwa zwei bis drei Stunden Zeit für Aufnahmen einplanen können.",
+      "Ihre Marke langfristig und nachhaltig aufbauen möchten.",
+      "Social Media als festen Teil Ihrer Unternehmenskommunikation sehen."
     ],
     "no": [
-      "Niemand aus Ihrem Team vor die Kamera möchte.",
-      "Sie Ergebnisse über Nacht erwarten.",
-      "Sie Social Media nur als reine Verkaufsplattform sehen."
+      "niemanden im Unternehmen haben, der vor die Kamera möchte.",
+      "Ergebnisse über Nacht erwarten.",
+      "Social Media nur als reine Werbefläche für schnelle Angebote sehen.",
+      "ausschließlich auf Provisionsbasis arbeiten möchten."
     ]
   },
   "stimmen": {
@@ -169,9 +171,9 @@
     ]
   },
   "kontakt": {
-    "eyebrow": "Lassen Sie uns sprechen!",
-    "title": "Werden Sie zur ersten Wahl in Ihrer Region und im gesamten DACH-Raum.",
-    "sub": "30 Minuten · Video-Call · 100 % unverbindlich · mit Christian",
+    "eyebrow": "Lassen Sie uns sprechen",
+    "title": "Machen Sie Ihr Unternehmen endlich sichtbar",
+    "sub": "30 Minuten · Videogespräch · Unverbindlich · Mit Christian",
     "calendarIntro": "Wählen Sie sich einen freien Termin aus. Sie erhalten im Anschluss eine Bestätigung per E-Mail. Wir freuen uns auf Sie!",
     "calendarTitle": "Termin bei Socials by Lorena buchen",
     "writeFirst": "Lieber erstmal schreiben?",
@@ -220,18 +222,18 @@
   },
   "branchen": {
     "eyebrow": "Ihre Branche",
-    "title": "Wo wir Sie unterstützen.",
-    "intro": "Wählen Sie Ihre Branche und sehen Sie, wie wir genau Ihre Herausforderungen angehen.",
+    "title": "Für wen wir arbeiten",
+    "intro": "Aus welcher Branche kommen Sie?",
     "reise": {
-      "label": "Reiseveranstalter, Hotels & Travel Brands",
+      "label": "Reiseveranstalter, Hotels und Reiseanbieter",
       "title": "Reisebranche",
-      "text": "Damit Ihre Kunden Sie lieben, bevor sie bei Ihnen buchen.",
+      "text": "Zeigen Sie die echten Geschichten hinter Ihren Reisen, damit Gäste direkt bei Ihnen buchen.",
       "cta": "Zur Reisebranche"
     },
     "immobilien": {
-      "label": "Makler, Bauträger & Verwalter",
+      "label": "Makler, Bauträger und Verwalter",
       "title": "Immobilienbranche",
-      "text": "Damit Eigentümer Sie kennen, bevor sie jemand anderen anrufen.",
+      "text": "Werden Sie in Ihrer Region als vertrauenswürdiger Ansprechpartner bekannt, noch bevor ein Verkauf ansteht.",
       "cta": "Zur Immobilienbranche"
     }
   },
@@ -247,12 +249,12 @@
       "description": "Content- und Kundenakquise-System auf Social Media für Reiseveranstalter, Hotels und Travel Brands. Strategie, Content und Community Management aus einer Hand."
     },
     "hero": {
-      "eyebrow": "Social Media für Reiseveranstalter, Hotels & Travel Brands",
-      "title": "Damit Ihre Kunden Sie bereits lieben, bevor sie bei Ihnen buchen.",
-      "sub": "Wir verwandeln Ihre Social Media Kanäle in eine digitale Erlebniswelt. Mit authentischem Content und echtem Community Building stärken wir Ihre Marke und sorgen ganz natürlich für mehr Buchungen.",
-      "cta": "Jetzt Erstgespräch buchen!",
-      "cta2": "E-Mail schreiben",
-      "trust": "Ihr Dreamteam aus Dresden. Remote im gesamten DACH-Raum.",
+      "eyebrow": "Social Media für Hotels und Reiseveranstalter",
+      "title": "Zeigen Sie Ihre Reisen so, wie sie wirklich sind",
+      "sub": "Schöne Stockfotos und Videos gibt es im Internet genug. Wir legen Wert darauf, die Persönlichkeit Ihres Unternehmens zu zeigen und eine echte Verbindung zu Ihren Followern aufzubauen.",
+      "cta": "Erstgespräch buchen",
+      "cta2": "Nachricht schreiben",
+      "trust": "Ihr Zweierteam aus Dresden. Remote im gesamten deutschsprachigen Raum.",
       "images": [
         "/images/hero-reise-1.jpg",
         "/images/hero-reise-2.jpg",
@@ -261,43 +263,43 @@
     },
     "problem": {
       "eyebrow": "Erkennen Sie sich wieder?",
-      "title": "Sie verkaufen fantastische Reisen, sind aber zu abhängig von Mundpropaganda?",
-      "text": "Social Media kostet Sie Zeit und Nerven, ohne dass Ihre Marke wirklich strahlt? Währenddessen begeistert die Konkurrenz online Ihre Zielgruppe und sichert sich die Buchungen. Lassen Sie uns das ändern!",
+      "title": "Ihre Reisen sind großartig, aber online sieht es kaum jemand?",
+      "text": "Viele Reiseanbieter verlassen sich stark auf Empfehlungen. Gleichzeitig fehlt im Alltag oft die Zeit und das Fachwissen für gute Beiträge, während andere Anbieter online die ganze Aufmerksamkeit abgreifen.",
       "points": [
         {
-          "title": "Instagram läuft nebenher",
-          "text": "Zwischen Beratung, Reiseplanung und Saisonspitzen bleibt für Social Media keine Zeit. Gepostet wird, wenn es passt, ohne Strategie und ohne Rhythmus."
+          "title": "Instagram läuft nur nebenbei",
+          "text": "Zwischen Kundenberatung, Planung und der Hauptsaison bleibt kaum Luft im Alltag. Beiträge entstehen oft erst dann, wenn gerade eine Lücke ist, und ohne festen Plan dahinter."
         },
         {
-          "title": "Schöne Bilder, wenig Nähe",
-          "text": "Traumstrände gibt es überall. Was fehlt, sind Gesichter, Geschichten und das Gefühl, wie es bei Ihnen wirklich ist."
+          "title": "Schöne Fotos reichen nicht mehr",
+          "text": "Tolle Landschaften zeigt jeder, aber oft wirkt das Unternehmen dahinter anonym. Keiner kennt das Team oder die Geschichte hinter den Reisen, und die Beiträge lösen bei den Nutzern keine echten Emotionen aus."
         },
         {
-          "title": "Material liegt brach",
-          "text": "Reiseleiter und Kunden liefern tolles Material. Es liegt auf Festplatten, weil niemand Zeit hat, es zu sichten und zu schneiden."
+          "title": "Gutes Material bleibt liegen",
+          "text": "Ihre Reiseleiter und Gäste machen ständig tolle Aufnahmen. Meistens landen diese Dateien aber auf einer großen Festplatte, weil niemand die Zeit hat, sie vernünftig zu schneiden."
         }
       ]
     },
     "loesung": {
       "eyebrow": "Unsere Lösung",
-      "title": "So machen wir Ihre Reisen sichtbar.",
-      "intro": "Sie liefern das Rohmaterial, wir übernehmen Strategie, Content, Posting und Community. Ihr Profil wird zur täglichen Inspiration für Ihren idealen Kunden.",
+      "title": "So machen wir Lust auf Ihre nächste Reise",
+      "intro": "Sie liefern uns kurze Einblicke aus dem Alltag und von Ihren Touren. Wir verwandeln das Material in lebendige Inhalte, die regelmäßig neue Anfragen bringen.",
       "items": [
         {
-          "title": "Strategie statt Bauchgefühl",
-          "text": "Wir definieren Positionierung, Zielgruppe und Content-Säulen. Per Viral Market Research sehen wir, was in der Reisebranche begeistert. Ein eigener Voice-Style-Guide sorgt dafür, dass alles nach Ihnen klingt."
+          "title": "Ein klarer Plan statt Bauchgefühl",
+          "text": "Wir definieren Ihre Zielgruppe und prüfen genau, welche Themen Reiselustige gerade ansprechen. So entsteht ein Auftritt, der genau zu Ihrem Haus oder Ihren Touren passt."
         },
         {
-          "title": "Nähe durch echte Gesichter",
-          "text": "Mit Skripten und unserer Guided Filming Session drehen Sie Ihren Monats-Content in 2–3 Stunden selbst. Ihr Team und Ihre Reiseleiter werden zu vertrauten Gesichtern, wir schneiden und designen alles."
+          "title": "Emotionen und echte Gesichter",
+          "text": "Wir möchten bei Ihrer Zielgruppe echte Vorfreude wecken, sodass sich die Menschen schon selbst auf Ihrer Reise sehen. Mit einfachen Skripten und Anweisungen nehmen Sie oder Ihre Reiseleiter das Material ganz unkompliziert auf und wir übernehmen den Schnitt."
         },
         {
-          "title": "Anfragen statt nur Likes",
-          "text": "Wir posten zur besten Zeit, antworten Ihren Followern und filtern ernsthafte Buchungsanfragen für Sie vor. In monatlichen Strategy-Sessions optimieren wir den Erfolg."
+          "title": "Echte Anfragen statt nur Likes",
+          "text": "Wir kümmern uns um das Hochladen, beantworten Fragen in den Kommentaren und leiten ernsthafte Buchungsanfragen direkt an Sie weiter."
         }
       ],
       "note": "",
-      "cta": "Jetzt Erstgespräch buchen!"
+      "cta": "Erstgespräch buchen"
     }
   },
   "immobilien": {
@@ -306,12 +308,12 @@
       "description": "Social Media Management für Immobilienunternehmen: Strategie, Content und Community Management aus einer Hand, damit Eigentümer Sie kennen, bevor sie anrufen."
     },
     "hero": {
-      "eyebrow": "Social Media für Makler, Bauträger & Verwalter",
-      "title": "Damit Eigentümer Sie schon kennen, bevor sie jemand anderen anrufen.",
-      "sub": "Wir machen Sie auf Instagram und LinkedIn zum bekannten Gesicht Ihrer Region. Strategie, Schnitt, Texte und Community Management übernehmen wir. Sie liefern das Rohmaterial, wir sagen Ihnen genau, was.",
-      "cta": "Jetzt Erstgespräch buchen!",
-      "cta2": "E-Mail schreiben",
-      "trust": "Ihr Dreamteam aus Dresden. Remote im gesamten DACH-Raum.",
+      "eyebrow": "Social Media für Makler, Bauträger und Verwalter",
+      "title": "Gewinnen Sie das Vertrauen von Eigentümern in Ihrer Region und darüber hinaus",
+      "sub": "Immobilien sind Vertrauenssache. Wir positionieren Sie auf Instagram und LinkedIn als kompetenten Ansprechpartner, damit Eigentümer zuerst an Sie denken, wenn ein Verkauf ansteht.",
+      "cta": "Erstgespräch buchen",
+      "cta2": "Nachricht schreiben",
+      "trust": "Ihr Zweierteam aus Dresden. Remote im gesamten deutschsprachigen Raum.",
       "images": [
         "/images/hero-immobilien-1.jpg",
         "/images/hero-immobilien-2.jpg",
@@ -320,43 +322,43 @@
     },
     "problem": {
       "eyebrow": "Erkennen Sie sich wieder?",
-      "title": "Sie arbeiten sorgfältig, aber online wirkt alles wie bei allen anderen?",
-      "text": "Auf Portalen stehen ähnliche Grundrisse, Texte und Preise nebeneinander. Wie Sie denken, vermarkten und Probleme lösen, sieht dort niemand. Währenddessen wird der Sichtbarere zuerst angerufen. Lassen Sie uns das ändern!",
+      "title": "Sie leisten gute Arbeit, aber online wirken alle Makler gleich?",
+      "text": "Auf Immobilienportalen stehen ähnliche Grundrisse und Preise direkt nebeneinander. Wie sorgfältig Sie mit Ihren Kunden arbeiten und wie Sie Probleme lösen, sieht dort niemand. Am Ende bekommt oft derjenige den Auftrag, der sich sichtbar von der Masse abhebt.",
       "points": [
         {
-          "title": "Zu spät im Blick",
-          "text": "Portale erreichen Menschen erst, wenn sie schon suchen. Eigentümer, bei denen Erbschaft, Umzug oder Trennung erst anstehen, kennen Sie noch nicht."
+          "title": "Zu spät im Gespräch",
+          "text": "Portale erreichen Menschen meistens erst, wenn die Entscheidung längst gefallen ist. Eigentümer, bei denen ein Verkauf durch Erbschaft oder Umzug erst in einigen Monaten ansteht, kennen Sie bis dahin noch gar nicht."
         },
         {
-          "title": "Objektposts bauen keine Marke",
-          "text": "Ein Beitrag pro Objekt ist nach dem Verkauf verschwunden. Es bleibt kein Gesicht und keine Haltung, an die man sich erinnert."
+          "title": "Reine Objektbilder bleiben nicht hängen",
+          "text": "Ein Beitrag über ein einzelnes Objekt ist schnell vergessen, und niemand möchte auf Social Media nur Werbung sehen. Was zählt, sind das Team hinter dem Namen, eine klare Haltung und echte Inhalte, die Vertrauen wecken."
         },
         {
-          "title": "Keine Zeit, kein Risiko",
-          "text": "Beratung, Besichtigungen und Verhandlungen füllen den Tag. Dazu kommt die Sorge vor Fehlern bei Bildrechten und Pflichtangaben."
+          "title": "Keine Zeit für die Umsetzung",
+          "text": "Besichtigungen, Gespräche und Verhandlungen füllen Ihren gesamten Alltag. Außerdem fehlt oft die Ruhe und das nötige Wissen, um sich nebenbei um Bildrechte und das nächste Reel zu kümmern."
         }
       ]
     },
     "loesung": {
       "eyebrow": "Unsere Lösung",
-      "title": "So machen wir Sie sichtbar.",
-      "intro": "Sie liefern das Rohmaterial, wir übernehmen Strategie, Content, Posting und Community. Ihr Profil zeigt, wie Sie denken und arbeiten, bevor jemand zum Hörer greift.",
+      "title": "So werden Sie zur ersten Wahl vor Ort",
+      "intro": "Sie teilen Ihr Fachwissen kurz vor der Kamera und wir kümmern uns um die gesamte Umsetzung. So bauen Sie sich online einen Ruf auf, der Ihnen im Erstgespräch sofort den Rücken stärkt.",
       "items": [
         {
-          "title": "Früh bekannt werden",
-          "text": "Mit Marktübersichten, Verkaufsabläufen und Checklisten erreichen Sie Eigentümer, bevor ein Verkauf akut wird. Wir planen die Reichweite auf Instagram und LinkedIn lokal für Ihre Region."
+          "title": "Frühzeitig bekannt werden",
+          "text": "Mit authentischen Einblicken in Ihren Alltag, klaren Tipps zum Verkauf sowie Ihren Unternehmenserfolgen erreichen Sie Eigentümer in Ihrer Region, noch bevor diese nach einem anderen Makler suchen."
         },
         {
-          "title": "Haltung statt Objekt-Kacheln",
-          "text": "Reels mit Gesicht, Einordnungen und Einblicke in Ihren Alltag. Mit Skripten und unserer Guided Filming Session drehen Sie Ihren Monats-Content in 2–3 Stunden selbst, wir schneiden und designen alles."
+          "title": "Persönlichkeit statt reiner Anzeigen",
+          "text": "Wir stellen Sie vor die Kamera und zeigen Ihre Arbeitsweise sowie Ihre Unternehmensphilosophie. Aus dem Material, das Sie uns liefern, erstellen wir professionelle und authentische Beiträge."
         },
         {
           "title": "Sauber und vorqualifiziert",
-          "text": "Wir antworten Ihren Followern und filtern ernsthafte Anfragen für Sie vor. Bei Bildern und Personen achten wir auf Einwilligungen und Pflichtangaben. Die rechtliche Prüfung bleibt bei Ihnen."
+          "text": "Wir möchten, dass Ihre Community wächst und Sie sich klar von anderen Immobilienunternehmen abheben. Deshalb legen wir viel Wert auf Transparenz, Ehrlichkeit und Einzigartigkeit in Ihren Inhalten. Gleichzeitig betreuen wir Ihre Follower und qualifizieren ernsthafte Anfragen für Sie vor."
         }
       ],
-      "note": "Ehrlich gesagt: Social Media ersetzt weder Bewertung noch Verhandlung. Es wärmt vor, senkt Skepsis und macht das Erstgespräch leichter.",
-      "cta": "Jetzt Erstgespräch buchen!"
+      "note": "Ehrlich gesagt: Social Media ersetzt weder eine gute Bewertung noch Ihr Verhandlungsgeschick. Es sorgt aber dafür, dass Menschen Ihnen schon vor dem ersten Anruf vertrauen.",
+      "cta": "Erstgespräch buchen"
     }
   }
 }
