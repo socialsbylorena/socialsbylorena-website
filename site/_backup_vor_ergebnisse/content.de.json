@@ -1,0 +1,364 @@
+{
+  "meta": {
+    "title": "Socials by Lorena | Social Media Management für Reise- und Immobilienunternehmen",
+    "description": "Content- und Kundenakquise-System auf Social Media für Reiseveranstalter, Hotels, Makler, Bauträger und Verwalter. Strategie, Content, Community Management und Reporting aus einer Hand."
+  },
+  "nav": {
+    "about": "Über uns",
+    "leistungen": "Leistungen",
+    "ablauf": "Ablauf",
+    "stimmen": "Stimmen",
+    "kontakt": "Kontakt",
+    "cta": "Erstgespräch buchen",
+    "menu": "Menü",
+    "reise": "Reisebranche",
+    "immobilien": "Immobilienbranche"
+  },
+  "hero": {
+    "eyebrow": "Social Media für Reise und Immobilien",
+    "title": "Wir machen Ihr Unternehmen sichtbar.",
+    "sub": "Wir betreuen Ihre Kanäle von der ersten Idee bis zum fertigen Beitrag. So gewinnen Sie Schritt für Schritt Sichtbarkeit in Ihrer Zielgruppe und bauen eine echte Community auf, die am Ende auch bei Ihnen anfragt.",
+    "cta": "Erstgespräch buchen",
+    "cta2": "Nachricht schreiben",
+    "trust": "Ihr Zweierteam aus Dresden.",
+    "images": [
+      "/images/hero-1.jpg",
+      "/images/hero-2.jpg",
+      "/images/hero-3.jpg"
+    ]
+  },
+  "about": {
+    "eyebrow": "Über uns",
+    "title": "Hi, wir sind\nChristian & Lorena",
+    "people": [
+      {
+        "name": "Lorena",
+        "role": "Strategie, Content & Design",
+        "text": "Lorena ist Grafikdesignerin und Social Media Managerin und übernimmt Strategie, Design und Schnitt aller Inhalte."
+      },
+      {
+        "name": "Christian",
+        "role": "Vertrieb & Prozesse",
+        "text": "Christian kümmert sich im Hintergrund um Prozesse und Abläufe sowie um den Vertrieb und die Analyse."
+      }
+    ],
+    "intro": "Seit 2022 reisen wir als digitale Nomaden um die Welt und lassen uns bei möglichen Unterkünften und Reisen genau wie Ihre Kunden über Social Media inspirieren. Diesen ehrlichen Blick von außen bringen wir in unsere tägliche Arbeit mit ein.",
+    "outro": "Bei uns landen Sie nicht in einer anonymen Großagentur mit ständig wechselnden Ansprechpartnern. Sie arbeiten direkt mit uns als Zweierteam. Wir sind flexibel, denken mit und erklären Ihnen immer offen, warum wir welchen Schritt gehen."
+  },
+  "leistungen": {
+    "eyebrow": "Unsere Leistungen",
+    "title": "Alles aus einer Hand",
+    "intro": "Unser Fokus liegt auf organischem Social Media, das langfristig Vertrauen aufbaut. Sie liefern das Rohmaterial aus Ihrem Alltag und wir kümmern uns um den gesamten Rest.",
+    "tabs": [
+      {
+        "label": "Strategie und Recherche",
+        "text": "Wir legen gemeinsam fest, wofür Ihre Marke steht und wen Sie erreichen möchten. Durch eine genaue Marktrecherche finden wir heraus, welche Themen in Ihrer Branche wirklich funktionieren. Dabei achten wir streng darauf, dass jeder Beitrag echt bleibt und nach Ihnen klingt."
+      },
+      {
+        "label": "Content und Design",
+        "text": "Wir wollen weg von austauschbarer Werbung und hin zu echter Persönlichkeit. Dafür schreiben wir klare Skripte und drehen nach einfachen Anweisungen. Wenn Sie nicht aus dem Raum Dresden kommen, nehmen Sie Ihren gesamten Monatsbedarf mit unserer Anleitung in nur zwei bis drei Stunden selbst auf. Danach übernehmen wir das Video Editing und Design für Ihre Social Media Beiträge."
+      },
+      {
+        "label": "Veröffentlichung und Community",
+        "text": "Wir planen alle Beiträge sauber vor und sorgen für einen festen Rhythmus auf Ihren Kanälen. Gleichzeitig bleiben wir aktiv für Ihre Follower da, beantworten Kommentare und Nachrichten und filtern ernsthafte Kundenanfragen für Sie vor."
+      },
+      {
+        "label": "Analyse und Austausch",
+        "text": "Sie erhalten Zugang zu Ihrem eigenen Content Kalender, in dem Sie alle Beiträge ganz einfach per Klick freigeben können. Am Ende jedes Monats werten wir gemeinsam aus, was am besten ankam, und passen die Strategie für den nächsten Monat an. Für schnelle Fragen zwischendurch sind wir jederzeit per WhatsApp für Sie erreichbar."
+      }
+    ],
+    "extrasTitle": "Zusätzlich buchbar",
+    "extras": [
+      {
+        "label": "Branding und Grafikdesign",
+        "text": "Ihre Marke hat noch kein einheitliches Erscheinungsbild? Wir entwickeln ein klares Paket mit Logo, Farben, Schriften und Vorlagen für Ihre Kanäle. Alles passt zusammen, sowohl online als auch für Ihre Drucksachen."
+      },
+      {
+        "label": "Landingpages",
+        "text": "Ihre Website ist in die Jahre gekommen und braucht einen frischen Anstrich? Wir gestalten und programmieren Ihre neue Seite mit klarem Aufbau, verständlichen Texten und direkter Kontaktmöglichkeit."
+      },
+      {
+        "label": "Content Shooting vor Ort",
+        "text": "Sie möchten die Videos lieber nicht selbst drehen? In Sachsen kommen wir gerne direkt zu Ihnen ins Unternehmen. Liegt Ihr Standort weiter weg, schicken wir erfahrene Fotografen und Videografen aus unserem Netzwerk zu Ihnen. An nur einem Tag entsteht so Material für die nächsten drei Monate."
+      },
+      {
+        "label": "LinkedIn Betreuung",
+        "text": "LinkedIn ist für Sie noch Neuland? Wir überarbeiten Ihr Profil, entwickeln eine klare Strategie und schreiben Ihre Beiträge. Das ist ideal, um neue Geschäftskontakte und Partner zu gewinnen."
+      },
+      {
+        "label": "Bezahlte Werbung",
+        "text": "Sie haben schon Anzeigen geschaltet, aber bisher kaum Ergebnisse gesehen? Sobald Ihre Kanäle organisch gut laufen, bewerben wir Ihre stärksten Beiträge gezielt weiter und holen so noch mehr passende Anfragen rein."
+      },
+      {
+        "label": "Social Media Beratung",
+        "text": "Sie möchten Ihre Kanäle lieber selbst betreuen oder einen Mitarbeiter schulen? In unserer dreimonatigen Begleitung bauen wir gemeinsam das Fundament auf und geben Ihnen das gesamte Handwerkszeug für den Alltag mit."
+      }
+    ],
+    "extrasHint": "Klick für mehr"
+  },
+  "ablauf": {
+    "eyebrow": "Der Ablauf",
+    "title": "So arbeiten wir zusammen",
+    "intro": "",
+    "steps": [
+      {
+        "title": "Kennenlernen",
+        "text": "Wir sprechen unverbindlich über Ihre Ziele und erstellen ein passendes Angebot."
+      },
+      {
+        "title": "Startgespräch",
+        "text": "Mit einem kurzen Fragebogen und einem gemeinsamen Gespräch legen wir Ihre Strategie für die ersten 90 Tage fest."
+      },
+      {
+        "title": "Marktrecherche",
+        "text": "Wir prüfen genau, welche Inhalte in Ihrer Branche aktuell für Reichweite und Anfragen sorgen."
+      },
+      {
+        "title": "Skripte und Dreh",
+        "text": "Sie erhalten einfache Drehanweisungen und Skripte von uns und senden uns die fertigen Aufnahmen zu."
+      },
+      {
+        "title": "Schnitt und Design",
+        "text": "Wir schneiden Ihre Videos, gestalten die Grafiken und legen alles zur Freigabe in Ihren Kalender."
+      },
+      {
+        "title": "Veröffentlichung",
+        "text": "Nach Ihrer Freigabe laden wir alle Beiträge zu den besten Zeiten für Sie hoch."
+      },
+      {
+        "title": "Community und Auswertung",
+        "text": "Wir kümmern uns um Ihre Follower, werten jeden Monat gemeinsam die Performance Ihrer Beiträge aus und entwickeln so Ihre Kanäle stetig weiter."
+      }
+    ]
+  },
+  "fit": {
+    "eyebrow": "Passt das?",
+    "title": "Passt eine Zusammenarbeit?",
+    "yesTitle": "Wir passen gut zusammen, wenn Sie …",
+    "noTitle": "Wir passen eher nicht zusammen, wenn Sie …",
+    "yes": [
+      "bereit sind, sich oder Ihr Team vor der Kamera zu zeigen.",
+      "jeden Monat etwa zwei bis drei Stunden Zeit für Aufnahmen einplanen können.",
+      "Ihre Marke langfristig und nachhaltig aufbauen möchten.",
+      "Social Media als festen Teil Ihrer Unternehmenskommunikation sehen."
+    ],
+    "no": [
+      "niemanden im Unternehmen haben, der vor die Kamera möchte.",
+      "Ergebnisse über Nacht erwarten.",
+      "Social Media nur als reine Werbefläche für schnelle Angebote sehen.",
+      "ausschließlich auf Provisionsbasis arbeiten möchten."
+    ]
+  },
+  "stimmen": {
+    "eyebrow": "Feedback",
+    "title": "Was unsere Kund:innen sagen.",
+    "items": [
+      {
+        "quote": "Die Zusammenarbeit mit Lorena war äußerst positiv. Sie hat ein bemerkenswertes Gespür für Ästhetik und Details. Die Kommunikation war angenehm und professionell. Das Ergebnis hat meine Erwartungen sogar noch übertroffen.",
+        "name": "Dana Scheider",
+        "role": "Dein-Buchladen.de"
+      },
+      {
+        "quote": "Lorena hat meine (…) Vorstellungen sofort verstanden und in ein klares, ästhetisches und benutzerfreundliches Website-Layout übersetzt. Die Umsetzung in WordPress verlief reibungslos, und die Kommunikation war stets effizient und auf den Punkt. Ich bin extrem zufrieden mit dem Ergebnis (…). Klare Empfehlung!",
+        "name": "Karsten Bindszus",
+        "role": "Bindszus John & Partner"
+      },
+      {
+        "quote": "(...) da steckt wirklich so viel Arbeit drin und vor allem merkt man, dass ihr das mit vollem Herzen macht. Vielen, vielen Dank dafür! 🥰 Wir haben jetzt einen richtig guten Leitfaden. (...) Wir freuen uns total, dass wir die Zusammenarbeit mit euch gestartet haben!!",
+        "name": "Nicole Forke",
+        "role": "AARA Hotel"
+      }
+    ]
+  },
+  "kontakt": {
+    "eyebrow": "Lassen Sie uns sprechen",
+    "title": "Machen Sie Ihr Unternehmen endlich sichtbar",
+    "sub": "30 Minuten · Videogespräch · Unverbindlich · Mit Christian",
+    "calendarIntro": "Wählen Sie sich einen freien Termin aus. Sie erhalten im Anschluss eine Bestätigung per E-Mail. Wir freuen uns auf Sie!",
+    "calendarTitle": "Termin bei Socials by Lorena buchen",
+    "writeFirst": "Lieber erstmal schreiben?",
+    "form": {
+      "name": "Name *",
+      "namePh": "Ihr Name",
+      "email": "E-Mail *",
+      "emailPh": "ihre@email.de",
+      "message": "Nachricht *",
+      "messagePh": "Erzählen Sie uns kurz von Ihrem Unternehmen sowie Ihren aktuellen Herausforderungen...",
+      "consent": "Ich stimme der Verarbeitung meiner Daten zu.",
+      "privacy": "Datenschutzerklärung",
+      "submit": "Nachricht senden →",
+      "thanksTitle": "Vielen Dank!",
+      "thanksText": "Wir melden uns innerhalb von 24 Stunden persönlich bei Ihnen.",
+      "error": "Das hat leider nicht geklappt. Bitte schreiben Sie uns direkt an lb@socialsbylorena.com."
+    },
+    "footnote": "Zweier-Team aus Dresden. Wir betreuen Unternehmen aus der Reise- und Immobilienbranche. Sie kommen aus einer anderen Branche? Sprechen Sie uns trotzdem gerne an!",
+    "calendarConsent": "Für die Terminbuchung binden wir den Kalender von Google ein. Beim Laden werden Daten, z. B. Ihre IP-Adresse, an Google übertragen. Mit einem Klick stimmen Sie dem zu.",
+    "calendarLoad": "Kalender laden",
+    "calendarOpen": "Oder direkt bei Google öffnen"
+  },
+  "footer": {
+    "tagline": "Full-Service-Social-Media-Management für Reise-, Hotel- und Immobilienunternehmen.",
+    "imprint": "Impressum",
+    "privacy": "Datenschutz",
+    "legalNote": "",
+    "rights": "Alle Rechte vorbehalten.",
+    "top": "Nach oben scrollen",
+    "navTitle": "Seiten",
+    "contactTitle": "Kontakt"
+  },
+  "a11y": {
+    "langDe": "Deutsch",
+    "langEn": "English",
+    "close": "Schließen",
+    "tabs": "Leistungsbereiche",
+    "steps": "Ablauf der Zusammenarbeit",
+    "rating": "5 von 5 Sternen"
+  },
+  "consent": {
+    "text": "Diese Website nutzt keine Tracking-Cookies. Für die Terminbuchung möchten wir den Google-Kalender anzeigen. Dabei werden Daten, z. B. Ihre IP-Adresse, an Google übertragen. Ihre Wahl wird in Ihrem Browser gespeichert.",
+    "accept": "Kalender erlauben",
+    "decline": "Ablehnen",
+    "settings": "Cookie-Einstellungen"
+  },
+  "branchen": {
+    "eyebrow": "Ihre Branche",
+    "title": "Für wen wir arbeiten",
+    "intro": "Aus welcher Branche kommen Sie?",
+    "reise": {
+      "label": "Reiseveranstalter, Hotels und Reiseanbieter",
+      "title": "Reisebranche",
+      "text": "Zeigen Sie die echten Geschichten hinter Ihren Reisen, damit Gäste direkt bei Ihnen buchen.",
+      "cta": "Zur Reisebranche"
+    },
+    "immobilien": {
+      "label": "Makler, Bauträger und Verwalter",
+      "title": "Immobilienbranche",
+      "text": "Werden Sie in Ihrer Region als vertrauenswürdiger Ansprechpartner bekannt, noch bevor jemand kauft oder verkauft.",
+      "cta": "Zur Immobilienbranche"
+    }
+  },
+  "legal": {
+    "imprint": "Impressum",
+    "privacy": "Datenschutzerklärung",
+    "back": "Zurück zur Startseite",
+    "note": ""
+  },
+  "reise": {
+    "meta": {
+      "title": "Social Media für Reiseveranstalter, Hotels & Travel Brands | Socials by Lorena",
+      "description": "Content- und Kundenakquise-System auf Social Media für Reiseveranstalter, Hotels und Travel Brands. Strategie, Content und Community Management aus einer Hand."
+    },
+    "hero": {
+      "eyebrow": "Social Media für Hotels und Reiseveranstalter",
+      "title": "Zeigen Sie Ihre Reisen so, wie sie wirklich sind",
+      "sub": "Schöne Stockfotos und Videos gibt es im Internet genug. Wir legen Wert darauf, die Persönlichkeit Ihres Unternehmens zu zeigen und eine echte Verbindung zu Ihren Followern aufzubauen.",
+      "cta": "Erstgespräch buchen",
+      "cta2": "Nachricht schreiben",
+      "trust": "Ihr Zweierteam aus Dresden.",
+      "images": [
+        "/images/hero-reise-1.jpg",
+        "/images/hero-reise-2.jpg",
+        "/images/hero-reise-3.jpg"
+      ]
+    },
+    "problem": {
+      "eyebrow": "Erkennen Sie sich wieder?",
+      "title": "Ihre Reisen sind großartig, aber online sieht es kaum jemand?",
+      "text": "Viele Reiseanbieter verlassen sich stark auf Empfehlungen. Gleichzeitig fehlt im Alltag oft die Zeit und das Fachwissen für gute Beiträge, während andere Anbieter online die ganze Aufmerksamkeit abgreifen.",
+      "points": [
+        {
+          "title": "Instagram läuft nur nebenbei",
+          "text": "Zwischen Kundenberatung, Planung und der Hauptsaison bleibt kaum Luft im Alltag. Beiträge entstehen oft erst dann, wenn gerade eine Lücke ist, und ohne festen Plan dahinter."
+        },
+        {
+          "title": "Schöne Fotos reichen nicht mehr",
+          "text": "Tolle Landschaften zeigt jeder, aber oft wirkt das Unternehmen dahinter anonym. Keiner kennt das Team oder die Geschichte hinter den Reisen, und die Beiträge lösen bei den Nutzern keine echten Emotionen aus."
+        },
+        {
+          "title": "Gutes Material bleibt liegen",
+          "text": "Ihre Reiseleiter und Gäste machen ständig tolle Aufnahmen. Meistens landen diese Dateien aber auf einer großen Festplatte, weil niemand die Zeit hat, sie vernünftig zu schneiden."
+        }
+      ]
+    },
+    "loesung": {
+      "eyebrow": "Unsere Lösung",
+      "title": "So machen wir Lust auf Ihre nächste Reise",
+      "intro": "Sie liefern uns kurze Einblicke aus dem Alltag und von Ihren Touren. Wir verwandeln das Material in lebendige Inhalte, die regelmäßig neue Anfragen bringen.",
+      "items": [
+        {
+          "title": "Ein klarer Plan statt Bauchgefühl",
+          "text": "Wir definieren Ihre Zielgruppe und prüfen genau, welche Themen Reiselustige gerade ansprechen. So entsteht ein Auftritt, der genau zu Ihrem Haus oder Ihren Touren passt."
+        },
+        {
+          "title": "Emotionen und echte Gesichter",
+          "text": "Wir möchten bei Ihrer Zielgruppe echte Vorfreude wecken, sodass sich die Menschen schon selbst auf Ihrer Reise sehen. Mit einfachen Skripten und Anweisungen nehmen Sie oder Ihre Reiseleiter das Material ganz unkompliziert auf und wir übernehmen den Schnitt."
+        },
+        {
+          "title": "Echte Anfragen statt nur Likes",
+          "text": "Wir kümmern uns um das Hochladen, beantworten Fragen in den Kommentaren und leiten ernsthafte Buchungsanfragen direkt an Sie weiter."
+        }
+      ],
+      "note": "",
+      "cta": "Erstgespräch buchen"
+    }
+  },
+  "immobilien": {
+    "meta": {
+      "title": "Social Media für Makler, Bauträger & Verwalter | Socials by Lorena",
+      "description": "Social Media Management für Immobilienunternehmen: Strategie, Content und Community Management aus einer Hand, damit Eigentümer Sie kennen, bevor sie anrufen."
+    },
+    "hero": {
+      "eyebrow": "Social Media für Makler, Bauträger und Verwalter",
+      "title": "Gewinnen Sie das Vertrauen von Käufern und Eigentümern in Ihrer Region",
+      "sub": "Immobilien sind Vertrauenssache. Wir positionieren Sie auf Instagram und LinkedIn als kompetenten Ansprechpartner, damit Ihre Zielgruppe schon an Sie denkt, bevor sie Kontakt zu einem Makler aufnimmt.",
+      "cta": "Erstgespräch buchen",
+      "cta2": "Nachricht schreiben",
+      "trust": "Ihr Zweierteam aus Dresden.",
+      "images": [
+        "/images/hero-immobilien-1.jpg",
+        "/images/hero-immobilien-2.jpg",
+        "/images/hero-immobilien-3.jpg"
+      ]
+    },
+    "problem": {
+      "eyebrow": "Erkennen Sie sich wieder?",
+      "title": "Sie leisten gute Arbeit, aber online wirken alle Makler gleich?",
+      "text": "Auf Immobilienportalen stehen ähnliche Grundrisse und Preise direkt nebeneinander. Wie sorgfältig Sie mit Ihren Kunden arbeiten und wie Sie Probleme lösen, sieht dort niemand. Am Ende bekommt oft derjenige den Auftrag, der sich deutlich von der Masse abhebt.",
+      "points": [
+        {
+          "title": "Zu spät im Gespräch",
+          "text": "Portale erreichen Menschen meist erst, wenn die Entscheidung längst gefallen ist. Eigentümer, die in einigen Monaten verkaufen, und Käufer, die gerade erst anfangen zu suchen, kennen Sie bis dahin noch gar nicht."
+        },
+        {
+          "title": "Aufwand ohne Ergebnis",
+          "text": "Jemand aus Ihrem Team kümmert sich schon um Ihren Online-Auftritt, oder Sie bezahlen eine Agentur dafür. Es steckt viel Zeit und Mühe drin, und trotzdem kommen keine qualifizierten Anfragen."
+        },
+        {
+          "title": "Keine Zeit für die Umsetzung",
+          "text": "Besichtigungen, Gespräche und Verhandlungen füllen Ihren gesamten Alltag. Außerdem fehlt oft die Ruhe und das nötige Wissen, um sich nebenbei um Bildrechte und das nächste Reel zu kümmern."
+        }
+      ]
+    },
+    "loesung": {
+      "eyebrow": "Unsere Lösung",
+      "title": "Vom Follower zur Anfrage: Ihr Weg in 3 Schritten",
+      "intro": "Sie teilen uns Ihr Fachwissen und Ihre Insider-Tipps, und wir kümmern uns um die gesamte Umsetzung. So bauen Sie online einen Ruf auf, der Ihnen im Erstgespräch sofort den Rücken stärkt.",
+      "items": [
+        {
+          "title": "Frühzeitig bekannt werden",
+          "text": "Mit authentischen Einblicken in Ihren Alltag, klaren Tipps zum Kauf und Verkauf sowie Ihren Unternehmenserfolgen erreichen Sie Eigentümer und Käufer in Ihrer Region, noch bevor diese nach einem Makler suchen."
+        },
+        {
+          "title": "Persönlichkeit statt Eigenwerbung",
+          "text": "Wir stellen Sie vor die Kamera und zeigen Ihre Arbeitsweise sowie Ihre Unternehmensphilosophie. Aus Ihrem Material machen wir Inhalte, die nach Ihnen klingen und echten Mehrwert bieten."
+        },
+        {
+          "title": "Klarer Prozess bis zur Anfrage",
+          "text": "Wir bauen Ihnen Social Media als funktionierenden Sales Funnel auf und legen viel Wert auf Transparenz und Einzigartigkeit in Ihren Inhalten. Gleichzeitig betreuen wir Ihre Community und qualifizieren ernsthafte Anfragen für Sie vor."
+        }
+      ],
+      "note": "",
+      "cta": "Erstgespräch buchen"
+    }
+  }
+}

@@ -192,6 +192,24 @@ function fitSec(fi) {
 </section>`;
 }
 
+function referenzenSec(r, lang) {
+  const stats = r.stats.map((s, i) => `
+        <div class="rstat reveal" style="--d:${i * 90}ms"><p class="rnum">${esc(s.prefix || '')}<span data-count="${s.count}">${s.count.toLocaleString(lang === 'en' ? 'en-US' : 'de-DE')}</span></p><p class="rcap">${esc(s.label)}</p></div>`).join('');
+  const shots = r.shots.map((s, i) => `
+        <figure class="rphone reveal" style="--d:${i * 90}ms"><div class="iph"><i class="isl" aria-hidden="true"></i><img src="${esc(s.img)}" alt="${esc(s.alt)}" loading="lazy" width="520" height="1160"></div></figure>`).join('');
+  return `
+<!-- REFERENZEN -->
+<section class="sec" id="ergebnisse">
+  <div class="wrap">
+    ${head(r.eyebrow, r.title, 'sec-head--center')}
+    <p class="lead lead--center reveal">${esc(r.intro)}</p>
+    <div class="rstats">${stats}</div>
+    <div class="rphones">${shots}</div>
+    ${r.note ? `<div class="rnote reveal">${r.note.split('\n\n').map((t) => `<p>${esc(t)}</p>`).join('')}</div>` : ''}
+  </div>
+</section>`;
+}
+
 function stimmenSec(st, a) {
   const initials = (n) => n.split(' ').map((x) => x[0]).join('').slice(0, 2).toUpperCase();
   const testi = st.items.map((t, i) => `
@@ -433,7 +451,7 @@ function renderPage(c, lang, page) {
   if (page === 'home') {
     return layout(c, lang, page, {
       title: c.meta.title, description: c.meta.description, ogImage: (c.hero.images || [])[0],
-      body: [heroSec(c.hero, a), branchenSec(c.branchen, lang), aboutSec(c.about), leistungenSec(c.leistungen, a), ablaufSec(c.ablauf, a), fitSec(c.fit), stimmenSec(c.stimmen, a), kontaktSec(c.kontakt, lang, page)].join('\n')
+      body: [heroSec(c.hero, a), branchenSec(c.branchen, lang), referenzenSec(c.referenzen, lang), aboutSec(c.about), leistungenSec(c.leistungen, a), ablaufSec(c.ablauf, a), fitSec(c.fit), stimmenSec(c.stimmen, a), kontaktSec(c.kontakt, lang, page)].join('\n')
     });
   }
   if (page === 'reise' || page === 'immobilien') {

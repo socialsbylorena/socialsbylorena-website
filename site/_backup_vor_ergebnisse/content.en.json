@@ -1,0 +1,364 @@
+{
+  "meta": {
+    "title": "Socials by Lorena | Social Media Management for Travel and Real Estate Companies",
+    "description": "A content and client-acquisition system on social media for tour operators, hotels, agents, developers and property managers. Strategy, content, community management and reporting from one source."
+  },
+  "nav": {
+    "about": "About Us",
+    "leistungen": "Services",
+    "ablauf": "Process",
+    "stimmen": "Testimonials",
+    "kontakt": "Contact",
+    "cta": "Book a Discovery Call",
+    "menu": "Menu",
+    "reise": "Travel",
+    "immobilien": "Real Estate"
+  },
+  "hero": {
+    "eyebrow": "Social media for travel and real estate",
+    "title": "We make your business visible.",
+    "sub": "We run your channels from the first idea to the finished post. Step by step, you gain visibility with your audience and build a real community that eventually reaches out to you.",
+    "cta": "Book a first call",
+    "cta2": "Send a message",
+    "trust": "Your two-person team from Dresden.",
+    "images": [
+      "/images/hero-1.jpg",
+      "/images/hero-2.jpg",
+      "/images/hero-3.jpg"
+    ]
+  },
+  "about": {
+    "eyebrow": "About us",
+    "title": "Hi, we are\nChristian & Lorena",
+    "people": [
+      {
+        "name": "Lorena",
+        "role": "Strategy, content & design",
+        "text": "Lorena is a graphic designer and social media manager and takes care of strategy, design and editing of all content."
+      },
+      {
+        "name": "Christian",
+        "role": "Sales & processes",
+        "text": "Christian takes care of processes and workflows behind the scenes, as well as sales and analysis."
+      }
+    ],
+    "intro": "Since 2022 we have been travelling the world as digital nomads, and just like your customers we let social media inspire us when choosing places to stay and trips. We bring this honest outside view into our daily work.",
+    "outro": "With us you will not end up in an anonymous large agency with constantly changing contacts. You work directly with us as a two-person team. We are flexible, think along with you and always explain openly why we take each step."
+  },
+  "leistungen": {
+    "eyebrow": "Our Services",
+    "title": "Everything from one source",
+    "intro": "Our focus is organic social media that builds trust over the long term. You provide the raw material from your day-to-day, and we take care of everything else.",
+    "tabs": [
+      {
+        "label": "Strategy and research",
+        "text": "Together we define what your brand stands for and who you want to reach. Through thorough market research we find out which topics really work in your industry. We make sure every post stays genuine and sounds like you."
+      },
+      {
+        "label": "Content and design",
+        "text": "We want to move away from interchangeable advertising towards real personality. We write clear scripts and you film following simple instructions. If you are not based near Dresden, you record your entire monthly content yourself in just two to three hours with our guidance. After that, we take care of video editing and design for your social media posts."
+      },
+      {
+        "label": "Publishing and community",
+        "text": "We schedule all posts cleanly and keep a steady rhythm on your channels. At the same time we stay active for your followers, answer comments and messages and pre-qualify serious customer enquiries for you."
+      },
+      {
+        "label": "Analysis and exchange",
+        "text": "You get access to your own content calendar, where you can approve every post with a single click. At the end of each month we review together what performed best and adjust the strategy for the next month. For quick questions in between, we are available on WhatsApp."
+      }
+    ],
+    "extrasTitle": "Available in addition",
+    "extras": [
+      {
+        "label": "Branding and graphic design",
+        "text": "Does your brand still lack a consistent look? We develop a clear package with logo, colours, fonts and templates for your channels. Everything fits together, online and in print."
+      },
+      {
+        "label": "Landing pages",
+        "text": "Is your website showing its age and in need of a fresh look? We design and build your new site with a clear structure, understandable copy and a direct way to get in touch."
+      },
+      {
+        "label": "On-site content shoots",
+        "text": "Would you rather not film the videos yourself? In Saxony we are happy to come to your company. If you are further away, we send experienced photographers and videographers from our network. In just one day you get material for the next three months."
+      },
+      {
+        "label": "LinkedIn management",
+        "text": "Is LinkedIn still new territory for you? We rework your profile, develop a clear strategy and write your posts. This is ideal for winning new business contacts and partners."
+      },
+      {
+        "label": "Paid advertising",
+        "text": "Have you already run ads but seen hardly any results? Once your channels perform well organically, we promote your strongest posts and bring in even more relevant enquiries."
+      },
+      {
+        "label": "Social media consulting",
+        "text": "Would you rather run your channels yourself or train an employee? In our three-month guidance we build the foundation together and give you all the tools for everyday work."
+      }
+    ],
+    "extrasHint": "Click to learn more"
+  },
+  "ablauf": {
+    "eyebrow": "Our Process",
+    "title": "How we work together",
+    "intro": "",
+    "steps": [
+      {
+        "title": "Getting to know each other",
+        "text": "We talk without obligation about your goals and put together a fitting offer."
+      },
+      {
+        "title": "Kick-off call",
+        "text": "With a short questionnaire and a joint conversation we set your strategy for the first 90 days."
+      },
+      {
+        "title": "Market research",
+        "text": "We check exactly which content in your industry currently drives reach and enquiries."
+      },
+      {
+        "title": "Scripts and filming",
+        "text": "You receive simple filming instructions and scripts from us and send us the finished recordings."
+      },
+      {
+        "title": "Editing and design",
+        "text": "We edit your videos, design the graphics and put everything in your calendar for approval."
+      },
+      {
+        "title": "Publishing",
+        "text": "Once you approve, we upload all posts at the best times for you."
+      },
+      {
+        "title": "Community and review",
+        "text": "We look after your followers, review the performance of your posts together every month and keep developing your channels."
+      }
+    ]
+  },
+  "fit": {
+    "eyebrow": "Is it a fit?",
+    "title": "Is a collaboration right for you?",
+    "yesTitle": "We are a good match if you …",
+    "noTitle": "We are less of a match if you …",
+    "yes": [
+      "are ready to show yourself or your team on camera.",
+      "can set aside about two to three hours a month for filming.",
+      "want to build your brand for the long term.",
+      "see social media as a fixed part of your business communication."
+    ],
+    "no": [
+      "have nobody in your company who wants to be on camera.",
+      "expect results overnight.",
+      "see social media purely as an advertising space for quick offers.",
+      "only want to work on a commission basis."
+    ]
+  },
+  "stimmen": {
+    "eyebrow": "Feedback",
+    "title": "What our clients say.",
+    "items": [
+      {
+        "quote": "Working with Lorena was extremely positive. She has a remarkable feel for aesthetics and detail. Communication was pleasant and professional. The result even exceeded my expectations.",
+        "name": "Dana Scheider",
+        "role": "Dein-Buchladen.de"
+      },
+      {
+        "quote": "Lorena immediately understood my ideas and translated them into a clear, aesthetic, and user-friendly website layout. The implementation in WordPress went smoothly, and the communication was always efficient and to the point. I am extremely satisfied with the result. Clear recommendation!",
+        "name": "Karsten Bindszus",
+        "role": "Bindszus John & Partner"
+      },
+      {
+        "quote": "(...) you can really tell that you put your heart into this. Thank you so much! 🥰 We now have a really good guideline. (...) We are so happy to have started this collaboration!!",
+        "name": "Nicole Forke",
+        "role": "AARA Hotel"
+      }
+    ]
+  },
+  "kontakt": {
+    "eyebrow": "Let's talk",
+    "title": "Finally make your business visible",
+    "sub": "30 minutes · Video call · No obligation · With Christian",
+    "calendarIntro": "Pick a free time slot. You will receive a confirmation via email shortly after. We look forward to meeting you!",
+    "calendarTitle": "Book an appointment with Socials by Lorena",
+    "writeFirst": "Prefer to write first?",
+    "form": {
+      "name": "Name *",
+      "namePh": "Your name",
+      "email": "Email *",
+      "emailPh": "you@email.com",
+      "message": "Message *",
+      "messagePh": "Briefly tell us about your business and your current challenges...",
+      "consent": "I agree to the processing of my data.",
+      "privacy": "Privacy policy",
+      "submit": "Send message →",
+      "thanksTitle": "Thank you!",
+      "thanksText": "We will get back to you personally within 24 hours.",
+      "error": "That didn't work, sorry. Please write to us directly at lb@socialsbylorena.com."
+    },
+    "footnote": "Two-person team from Dresden. We work with companies in the travel and real estate industries. Coming from a different industry? Feel free to get in touch anyway!",
+    "calendarConsent": "To book appointments we embed Google's calendar. When it loads, data such as your IP address is sent to Google. By clicking, you agree to this.",
+    "calendarLoad": "Load calendar",
+    "calendarOpen": "Or open directly on Google"
+  },
+  "footer": {
+    "tagline": "Full-service social media management for travel, hospitality and real estate companies.",
+    "imprint": "Legal notice",
+    "privacy": "Privacy policy",
+    "legalNote": "",
+    "rights": "All rights reserved.",
+    "top": "Scroll to top",
+    "navTitle": "Pages",
+    "contactTitle": "Contact"
+  },
+  "a11y": {
+    "langDe": "Deutsch",
+    "langEn": "English",
+    "close": "Close",
+    "tabs": "Service areas",
+    "steps": "How we work together",
+    "rating": "5 out of 5 stars"
+  },
+  "consent": {
+    "text": "This website uses no tracking cookies. For appointment booking we would like to show the Google calendar. Data such as your IP address is sent to Google. Your choice is stored in your browser.",
+    "accept": "Allow calendar",
+    "decline": "Decline",
+    "settings": "Cookie settings"
+  },
+  "branchen": {
+    "eyebrow": "Your industry",
+    "title": "Who we work for",
+    "intro": "Which industry are you in?",
+    "reise": {
+      "label": "Tour operators, hotels and travel providers",
+      "title": "Travel",
+      "text": "Show the real stories behind your trips, so guests book directly with you.",
+      "cta": "Go to Travel"
+    },
+    "immobilien": {
+      "label": "Agents, developers and property managers",
+      "title": "Real Estate",
+      "text": "Become the trusted contact in your region, before anyone starts buying or selling.",
+      "cta": "Go to Real Estate"
+    }
+  },
+  "legal": {
+    "imprint": "Legal notice",
+    "privacy": "Privacy policy",
+    "back": "Back to home page",
+    "note": "The legal notice and the privacy policy are provided in German."
+  },
+  "reise": {
+    "meta": {
+      "title": "Social Media for Tour Operators, Hotels & Travel Brands | Socials by Lorena",
+      "description": "A content and client-acquisition system on social media for tour operators, hotels and travel brands. Strategy, content and community management from one source."
+    },
+    "hero": {
+      "eyebrow": "Social media for hotels and tour operators",
+      "title": "Show your trips the way they really are",
+      "sub": "There are enough beautiful stock photos and videos on the internet. We focus on showing the personality of your company and building a real connection with your followers.",
+      "cta": "Book a first call",
+      "cta2": "Send a message",
+      "trust": "Your two-person team from Dresden.",
+      "images": [
+        "/images/hero-reise-1.jpg",
+        "/images/hero-reise-2.jpg",
+        "/images/hero-reise-3.jpg"
+      ]
+    },
+    "problem": {
+      "eyebrow": "Sound familiar?",
+      "title": "Your trips are great, but hardly anyone sees them online?",
+      "text": "Many travel providers rely heavily on word of mouth. At the same time, day to day there is often no time and no expertise for good posts, while other providers take all the attention online.",
+      "points": [
+        {
+          "title": "Instagram only runs on the side",
+          "text": "Between customer advice, planning and peak season there is hardly any room. Posts often only happen when there is a gap, with no fixed plan behind them."
+        },
+        {
+          "title": "Beautiful photos are no longer enough",
+          "text": "Everyone shows great landscapes, but the company behind them often feels anonymous. Nobody knows the team or the story behind the trips, and the posts do not trigger real emotions."
+        },
+        {
+          "title": "Good material stays unused",
+          "text": "Your guides and guests constantly take great footage. Most of the time these files end up on a big hard drive because nobody has the time to edit them properly."
+        }
+      ]
+    },
+    "loesung": {
+      "eyebrow": "Our solution",
+      "title": "How we make people want your next trip",
+      "intro": "You send us short glimpses from your day-to-day and from your tours. We turn the material into lively content that regularly brings new enquiries.",
+      "items": [
+        {
+          "title": "A clear plan instead of gut feeling",
+          "text": "We define your target group and check exactly which topics travellers respond to right now. The result is an appearance that fits your property or tours."
+        },
+        {
+          "title": "Emotions and real faces",
+          "text": "We want to spark real anticipation in your audience, so people can already see themselves on your trip. With simple scripts and instructions you or your guides record the material easily, and we take care of the editing."
+        },
+        {
+          "title": "Real enquiries instead of just likes",
+          "text": "We take care of uploading, answer questions in the comments and pass serious booking enquiries straight on to you."
+        }
+      ],
+      "note": "",
+      "cta": "Book a first call"
+    }
+  },
+  "immobilien": {
+    "meta": {
+      "title": "Social Media for Agents, Developers & Property Managers | Socials by Lorena",
+      "description": "Social media management for real estate companies: strategy, content and community management from one source, so owners know you before they call."
+    },
+    "hero": {
+      "eyebrow": "Social media for agents, developers and property managers",
+      "title": "Win the trust of buyers and owners in your region",
+      "sub": "Real estate is built on trust. We position you on Instagram and LinkedIn as a competent contact, so your target group already thinks of you before they get in touch with an agent.",
+      "cta": "Book a first call",
+      "cta2": "Send a message",
+      "trust": "Your two-person team from Dresden.",
+      "images": [
+        "/images/hero-immobilien-1.jpg",
+        "/images/hero-immobilien-2.jpg",
+        "/images/hero-immobilien-3.jpg"
+      ]
+    },
+    "problem": {
+      "eyebrow": "Sound familiar?",
+      "title": "You do good work, but online all agents look the same?",
+      "text": "On property portals, similar floor plans and prices sit right next to each other. How carefully you work with your clients and how you solve problems is invisible there. In the end the job often goes to whoever clearly stands out from the crowd.",
+      "points": [
+        {
+          "title": "Too late in the conversation",
+          "text": "Portals usually reach people only after the decision has long been made. Owners who will sell in a few months, and buyers who are just starting to search, do not know you yet."
+        },
+        {
+          "title": "Effort without results",
+          "text": "Someone on your team already looks after your online presence, or you pay an agency for it. A lot of time and effort goes in, and still no qualified enquiries come out."
+        },
+        {
+          "title": "No time for implementation",
+          "text": "Viewings, conversations and negotiations fill your entire day. On top of that, you often lack the calm and the know-how to handle image rights and the next reel on the side."
+        }
+      ]
+    },
+    "loesung": {
+      "eyebrow": "Our solution",
+      "title": "From follower to enquiry: your way in 3 steps",
+      "intro": "You share your expertise and insider tips with us, and we take care of the entire execution. This way you build a reputation online that backs you up straight away in the first call.",
+      "items": [
+        {
+          "title": "Become known early",
+          "text": "With authentic insights into your day-to-day, clear tips on buying and selling and your business successes, you reach owners and buyers in your region before they start looking for an agent."
+        },
+        {
+          "title": "Personality instead of self-promotion",
+          "text": "We put you in front of the camera and show how you work and what your company stands for. From your material we create content that sounds like you and offers real value."
+        },
+        {
+          "title": "A clear process to the enquiry",
+          "text": "We build social media for you as a working sales funnel and put great value on transparency and uniqueness in your content. At the same time we look after your community and pre-qualify serious enquiries for you."
+        }
+      ],
+      "note": "",
+      "cta": "Book a first call"
+    }
+  }
+}

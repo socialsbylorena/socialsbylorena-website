@@ -149,6 +149,52 @@
       "only want to work on a commission basis."
     ]
   },
+  "referenzen": {
+    "eyebrow": "Results",
+    "title": "From reach to inquiries.",
+    "intro": "Excerpts from real Instagram insights of our channels and client profiles.",
+    "stats": [
+      {
+        "count": 639396,
+        "prefix": "",
+        "label": "views in 60 days"
+      },
+      {
+        "count": 144466,
+        "prefix": "",
+        "label": "views from a single Reel"
+      },
+      {
+        "count": 680,
+        "prefix": "+",
+        "label": "new followers and over 6,000 profile visits in just 60 days"
+      },
+      {
+        "count": 316,
+        "prefix": "",
+        "label": "clicks on the link in bio"
+      }
+    ],
+    "shots": [
+      {
+        "img": "/images/ref-hotel-team.jpg",
+        "alt": "Instagram insights of a hotel post with 11,379 views"
+      },
+      {
+        "img": "/images/ref-nussknacker.jpg",
+        "alt": "Reel insights with 144,466 views and 113 new followers"
+      },
+      {
+        "img": "/images/ref-hotel-reel.jpg",
+        "alt": "Reel insights of a hotel with 45,168 views"
+      },
+      {
+        "img": "/images/ref-dashboard.jpg",
+        "alt": "Instagram dashboard with 639,396 views in 60 days"
+      }
+    ],
+    "note": "All grown organically and reaching the right audience.\n\nThis is made possible by an individual strategy, a well-thought-out content mix that grabs attention and builds trust, and a motivated team that enjoys the work."
+  },
   "stimmen": {
     "eyebrow": "Feedback",
     "title": "What our clients say.",

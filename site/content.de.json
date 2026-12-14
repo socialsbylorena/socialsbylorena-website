@@ -149,6 +149,52 @@
       "ausschließlich auf Provisionsbasis arbeiten möchten."
     ]
   },
+  "referenzen": {
+    "eyebrow": "Ergebnisse",
+    "title": "Aus Reichweite werden Anfragen.",
+    "intro": "Auszüge aus echten Instagram-Insights unserer Kanäle und Kundenprofile.",
+    "stats": [
+      {
+        "count": 639396,
+        "prefix": "",
+        "label": "Aufrufe in 60 Tagen"
+      },
+      {
+        "count": 144466,
+        "prefix": "",
+        "label": "Aufrufe mit einem einzigen Reel"
+      },
+      {
+        "count": 680,
+        "prefix": "+",
+        "label": "neue Follower und über 6.000 Profilaufrufe in nur 60 Tagen"
+      },
+      {
+        "count": 316,
+        "prefix": "",
+        "label": "Klicks auf den Link in der Bio"
+      }
+    ],
+    "shots": [
+      {
+        "img": "/images/ref-hotel-team.jpg",
+        "alt": "Instagram-Insights eines Hotel-Beitrags mit 11.379 Aufrufen"
+      },
+      {
+        "img": "/images/ref-nussknacker.jpg",
+        "alt": "Reel-Insights mit 144.466 Aufrufen und 113 neuen Followern"
+      },
+      {
+        "img": "/images/ref-hotel-reel.jpg",
+        "alt": "Reel-Insights eines Hotels mit 45.168 Aufrufen"
+      },
+      {
+        "img": "/images/ref-dashboard.jpg",
+        "alt": "Instagram-Dashboard mit 639.396 Aufrufen in 60 Tagen"
+      }
+    ],
+    "note": "Alles rein organisch gewachsen und bei der richtigen Zielgruppe angekommen.\n\nMöglich machen das eine individuelle Strategie, ein durchdachter Content-Mix, der Aufmerksamkeit weckt, Vertrauen aufbaut, und ein motiviertes Team, das Spaß an der Umsetzung hat."
+  },
   "stimmen": {
     "eyebrow": "Feedback",
     "title": "Was unsere Kund:innen sagen.",

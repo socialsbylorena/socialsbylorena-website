@@ -494,3 +494,28 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
 .page-plain .nav:not(.scrolled) .lang a[aria-current]{color:var(--bordeaux)}
 .page-plain .nav:not(.scrolled) .nav-cta{background:var(--bordeaux);color:#fff}
 .page-plain .nav:not(.scrolled) .burger span{background:var(--bordeaux)}
+
+
+/* Referenzen: Kennzahlen + Handy-Mockups */
+.rstats{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(12px,2vw,28px);max-width:1040px;margin:var(--gap-block) auto 0;text-align:center}
+.rstat+.rstat{border-left:1px solid var(--line)}
+.rnum{margin:0;font-family:var(--f-head);font-weight:500;font-size:clamp(1.8rem,3.1vw,2.7rem);line-height:1;color:var(--bordeaux);font-variant-numeric:tabular-nums}
+.rcap{margin:12px auto 0;font-size:var(--fs-small);color:var(--ink-soft);max-width:21ch;line-height:1.4}
+.rnote p{margin:0}.rnote p+p{margin-top:.9em}
+.rnote{max-width:58ch;margin:var(--gap-block) auto 0;text-align:center;font-size:var(--fs-lead);line-height:1.6;color:var(--ink-soft)}
+.rphones{display:flex;justify-content:center;align-items:flex-end;gap:clamp(10px,2vw,26px);margin-top:var(--gap-block)}
+.rphone{margin:0;flex:0 1 164px;min-width:0}
+.rphone:nth-child(odd){margin-bottom:clamp(0px,2.4vw,34px)}
+.iph{position:relative;background:#0a0a0b;border-radius:clamp(18px,2.4vw,30px);padding:clamp(4px,.6vw,7px);box-shadow:inset 0 0 0 1px #3a3a3d,0 26px 40px -26px rgba(49,3,31,.5)}
+.iph img{display:block;width:100%;height:auto;aspect-ratio:9/19.4;object-fit:cover;object-position:top;border-radius:clamp(14px,1.9vw,24px);background:#fff}
+.iph .isl{position:absolute;z-index:1;top:clamp(8px,1.1vw,13px);left:50%;width:30%;height:clamp(6px,.8vw,10px);margin-left:-15%;background:#000;border-radius:99px}
+@media(max-width:960px){
+  .rstats{grid-template-columns:repeat(2,1fr);row-gap:36px}
+  .rstat:nth-child(odd){border-left:0}
+}
+@media(max-width:760px){
+  .rstats{grid-template-columns:repeat(2,1fr);row-gap:32px}
+  .rstat+.rstat{border-left:0}
+  .rphones{overflow-x:auto;justify-content:flex-start;padding:6px var(--pad) 22px;margin-inline:calc(var(--pad)*-1);scroll-snap-type:x mandatory}
+  .rphone{flex:0 0 150px;scroll-snap-align:center;margin-bottom:0!important}
+}

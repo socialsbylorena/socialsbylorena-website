@@ -132,4 +132,25 @@
         .catch(function () { err.hidden = false; btn.disabled = false; });
     });
   }
+
+  /* Referenzen: Zahlen hochzählen */
+  var rs = $('.rstats');
+  if (rs) {
+    var counted = false, run = function () {
+      if (counted) return; counted = true;
+      $$('[data-count]', rs).forEach(function (el) {
+        var to = +el.getAttribute('data-count'), t0 = null;
+        if (reduce) return;
+        (function step(t) {
+          if (!t0) t0 = t;
+          var p = Math.min((t - t0) / 1400, 1), e = 1 - Math.pow(1 - p, 3);
+          el.textContent = Math.round(to * e).toLocaleString(d.documentElement.lang === 'en' ? 'en-US' : 'de-DE');
+          if (p < 1) requestAnimationFrame(step);
+        })(performance.now());
+      });
+    };
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (es, o) { if (es[0].isIntersecting) { o.disconnect(); run(); } }, { threshold: 0.4 }).observe(rs);
+    }
+  }
 })();
